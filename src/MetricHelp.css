@@ -1,0 +1,76 @@
+/* Small help popups for the two market survey indexes. */
+.metric-help {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+.metric-help .metric-help-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  font-weight: inherit;
+  text-align: left;
+  line-height: inherit;
+  cursor: help;
+}
+
+.metric-help .metric-help-trigger > span {
+  font: inherit;
+  color: inherit;
+}
+
+.metric-help .metric-help-icon {
+  flex-shrink: 0;
+  opacity: 0.75;
+}
+
+.metric-help .metric-help-trigger:hover .metric-help-icon,
+.metric-help .metric-help-trigger:focus-visible .metric-help-icon {
+  opacity: 1;
+}
+
+.metric-help .metric-help-trigger:focus-visible {
+  outline: 2px solid #f9bb4c;
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+.metric-help .metric-help-popup {
+  position: absolute;
+  z-index: 1000;
+  top: calc(100% + 8px);
+  left: 0;
+  width: 265px;
+  max-width: min(265px, calc(100vw - 36px));
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #267383;
+  border-radius: 9px;
+  background: #103342;
+  color: #fff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+  white-space: normal;
+  text-align: left;
+  pointer-events: none;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.28);
+}
+
+/* Keep popups inside narrow phone screens for second-column KPI cards. */
+.kpi-card.price .metric-help-popup,
+.overview-group-card:last-child .metric-help-popup {
+  left: auto;
+  right: 0;
+}
