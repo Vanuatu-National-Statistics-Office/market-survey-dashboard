@@ -1,6 +1,7 @@
 import { Capacitor } from '@capacitor/core'
 import vbosLogo from './assets/VBoS_logo.png'
 import marketSurveyCover from './assets/market-survey-cover.jpg'
+import MetricHelp, { INDEX_EXPLANATIONS } from './MetricHelp'
 import { useEffect, useState } from 'react'
 import Highcharts from 'highcharts'
 import { HighchartsReact } from 'highcharts-react-official'
@@ -1230,11 +1231,12 @@ if (isAndroidApp && showCoverPage) {
                 <BarChart3 size={24} />
               </div>
               <div>
-                <span>
-  {selectedCommodityLabel
-    ? `${selectedCommodityLabel} Volume Index`
-    : 'Overall Volume Index'}
-</span>
+                <MetricHelp
+                  metric="volume"
+                  label={selectedCommodityLabel
+                    ? `${selectedCommodityLabel} Volume Index`
+                    : 'Overall Volume Index'}
+                />
                 <strong>{currentVolumeIndex}</strong>
                 {renderAnnualChange(currentVolumeAnnualChange)}
               </div>
@@ -1245,11 +1247,12 @@ if (isAndroidApp && showCoverPage) {
                 <Tags size={24} />
               </div>
               <div>
-                <span>
-  {selectedCommodityLabel
-    ? `${selectedCommodityLabel} Price Index`
-    : 'Overall Price Index'}
-</span>
+                <MetricHelp
+                  metric="price"
+                  label={selectedCommodityLabel
+                    ? `${selectedCommodityLabel} Price Index`
+                    : 'Overall Price Index'}
+                />
                   <strong>{currentPriceIndex}</strong>
 
                   {renderAnnualChange(currentPriceAnnualChange)}
@@ -1309,13 +1312,13 @@ if (isAndroidApp && showCoverPage) {
           <h3>{group.name}</h3>
 
           <div className="overview-metric">
-            <span>Volume Index</span>
+            <MetricHelp metric="volume" label="Volume Index" />
             <strong>{group.volume}</strong>
           </div>
           {renderGroupChange(group.volumeAnnualChange, 'Volume')}
 
           <div className="overview-metric">
-            <span>Price Index</span>
+            <MetricHelp metric="price" label="Price Index" />
             <strong>{group.price}</strong>
           </div>
           {renderGroupChange(group.priceAnnualChange, 'Price')}
@@ -1472,7 +1475,7 @@ if (isAndroidApp && showCoverPage) {
     </div>
 
     <div>
-      <span>Volume Index</span>
+      <MetricHelp metric="volume" label="Volume Index" />
       <strong>{currentVolumeIndex}</strong>
 
       {renderAnnualChange(currentVolumeAnnualChange)}
@@ -1485,7 +1488,7 @@ if (isAndroidApp && showCoverPage) {
     </div>
 
     <div>
-      <span>Price Index</span>
+      <MetricHelp metric="price" label="Price Index" />
       <strong>{currentPriceIndex}</strong>
 
       {renderAnnualChange(currentPriceAnnualChange)}
@@ -1665,12 +1668,14 @@ if (isAndroidApp && showCoverPage) {
 </button>
               <button
               className={activeTable === 'volume' ? 'active' : ''}
+              title={INDEX_EXPLANATIONS.volume}
               onClick={() => setActiveTable('volume')}
 >
   Table 4: Volume Index
 </button>
              <button
                className={activeTable === 'priceIndex' ? 'active' : ''}
+               title={INDEX_EXPLANATIONS.price}
                onClick={() => setActiveTable('priceIndex')}
 >
   Table 5: Price Index
