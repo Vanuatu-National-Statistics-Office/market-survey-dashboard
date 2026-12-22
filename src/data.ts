@@ -4,9 +4,9 @@
 
 export const marketSurveyData = {
   "year": 2026,
-  "quarter": "June Quarter",
-  "month": "June",
-  "releaseDate": "",
+  "quarter": "September Quarter",
+  "month": "September",
+  "releaseDate": "16 December 2026",
   "periods": [
     {
       "label": "Mar 2025",
@@ -31,17 +31,25 @@ export const marketSurveyData = {
     {
       "label": "Jun 2026",
       "key": "jun2026"
+    },
+    {
+      "label": "Sep 2026",
+      "key": "sep2026"
     }
   ],
   "summary": {
-    "volumeIndex": 86,
-    "volumeChange": 17,
-    "priceIndex": 174,
-    "priceChange": -7,
-    "totalValue": 1169,
-    "totalValueChange": 30,
-    "sellers": 154,
-    "sellersChange": -16
+    "volumeIndex": 146,
+    "volumeChange": 69,
+    "volumeAnnualChange": 54,
+    "priceIndex": 156,
+    "priceChange": -11,
+    "priceAnnualChange": 7,
+    "totalValue": 1956,
+    "totalValueChange": 67,
+    "totalValueAnnualChange": 68,
+    "sellers": 231,
+    "sellersChange": 50,
+    "sellersAnnualChange": 23
   },
   "trend": [
     {
@@ -73,40 +81,51 @@ export const marketSurveyData = {
       "period": "Jun 2026",
       "volumeIndex": 86,
       "priceIndex": 174
+    },
+    {
+      "period": "Sep 2026",
+      "volumeIndex": 146,
+      "priceIndex": 156
     }
   ],
   "commodityGroups": [
     {
       "name": "Staple Produce",
-      "value": 802,
-      "volumeIndex": 120,
-      "volumeChange": -9,
-      "priceIndex": 140,
-      "priceChange": 6,
-      "sellers": 56
+      "value": 1088,
+      "volumeIndex": 164,
+      "volumeChange": 36,
+      "volumeAnnualChange": 57,
+      "priceIndex": 141,
+      "priceChange": 0,
+      "priceAnnualChange": -1,
+      "sellers": 76
     },
     {
       "name": "Fruits",
-      "value": 219,
-      "volumeIndex": 53,
-      "volumeChange": -40,
-      "priceIndex": 198,
-      "priceChange": 11,
-      "sellers": 54
+      "value": 286,
+      "volumeIndex": 79,
+      "volumeChange": 50,
+      "volumeAnnualChange": -4,
+      "priceIndex": 167,
+      "priceChange": -16,
+      "priceAnnualChange": 14,
+      "sellers": 38
     },
     {
       "name": "Vegetables",
-      "value": 149,
-      "volumeIndex": 25,
-      "volumeChange": 56,
-      "priceIndex": 120,
-      "priceChange": -19,
-      "sellers": 45
+      "value": 583,
+      "volumeIndex": 113,
+      "volumeChange": 362,
+      "volumeAnnualChange": 73,
+      "priceIndex": 127,
+      "priceChange": 6,
+      "priceAnnualChange": -3,
+      "sellers": 118
     }
   ],
-  "reportUrl": "reports/MS_JUN_26.pdf",
-  "excelUrl": "downloads/market-survey-june-2026.xlsx",
-  "sourceWorkbook": "MS_Tables 1-6_June_qtr_26.xlsx"
+  "reportUrl": "reports/MS_SEP_26.pdf",
+  "excelUrl": "downloads/market-survey-september-2026.xlsx",
+  "sourceWorkbook": "MS_Tables 1-6_SEP_qtr_26.xlsx"
 }
 
 export const quantitySupplied = [
@@ -118,24 +137,28 @@ export const quantitySupplied = [
       486,
       684,
       614,
-      560
+      560,
+      764
     ],
-    "quarterChange": -9,
-    "annualChange": 4,
+    "quarterChange": 36,
+    "annualChange": 57,
     "quarterChangeByPeriod": {
+      "sep2026": 36,
       "jun2026": -9,
       "mar2026": -10
     },
     "annualChangeByPeriod": {
+      "sep2026": 57,
       "jun2026": 4,
       "mar2026": 258
     },
     "group": true,
-    "jun2025": 537,
     "sep2025": 486,
     "dec2025": 684,
     "mar2026": 614,
     "jun2026": 560,
+    "sep2026": 764,
+    "jun2025": 537,
     "mar2025": 172
   },
   {
@@ -146,23 +169,27 @@ export const quantitySupplied = [
       230,
       396,
       178,
-      317
+      317,
+      454
     ],
-    "quarterChange": 78,
-    "annualChange": 25,
+    "quarterChange": 43,
+    "annualChange": 97,
     "quarterChangeByPeriod": {
+      "sep2026": 43,
       "jun2026": 78,
       "mar2026": -55
     },
     "annualChangeByPeriod": {
+      "sep2026": 97,
       "jun2026": 25,
       "mar2026": 50
     },
-    "jun2025": 253,
     "sep2025": 230,
     "dec2025": 396,
     "mar2026": 178,
     "jun2026": 317,
+    "sep2026": 454,
+    "jun2025": 253,
     "mar2025": 118
   },
   {
@@ -173,23 +200,27 @@ export const quantitySupplied = [
       951,
       657,
       534,
-      1343
+      1343,
+      1744
     ],
-    "quarterChange": 151,
-    "annualChange": 77,
+    "quarterChange": 30,
+    "annualChange": 83,
     "quarterChangeByPeriod": {
+      "sep2026": 30,
       "jun2026": 151,
       "mar2026": -19
     },
     "annualChangeByPeriod": {
+      "sep2026": 83,
       "jun2026": 77,
       "mar2026": 346
     },
-    "jun2025": 760,
     "sep2025": 951,
     "dec2025": 657,
     "mar2026": 534,
     "jun2026": 1343,
+    "sep2026": 1744,
+    "jun2025": 760,
     "mar2025": 120
   },
   {
@@ -200,23 +231,27 @@ export const quantitySupplied = [
       409,
       366,
       298,
-      352
+      352,
+      424
     ],
-    "quarterChange": 18,
-    "annualChange": -42,
+    "quarterChange": 20,
+    "annualChange": 4,
     "quarterChangeByPeriod": {
+      "sep2026": 20,
       "jun2026": 18,
       "mar2026": -18
     },
     "annualChangeByPeriod": {
+      "sep2026": 4,
       "jun2026": -42,
       "mar2026": 96
     },
-    "jun2025": 605,
     "sep2025": 409,
     "dec2025": 366,
     "mar2026": 298,
     "jun2026": 352,
+    "sep2026": 424,
+    "jun2025": 605,
     "mar2025": 153
   },
   {
@@ -227,23 +262,27 @@ export const quantitySupplied = [
       357,
       1444,
       992,
-      165
+      165,
+      849
     ],
-    "quarterChange": -83,
-    "annualChange": -23,
+    "quarterChange": 416,
+    "annualChange": 138,
     "quarterChangeByPeriod": {
+      "sep2026": 416,
       "jun2026": -83,
       "mar2026": -31
     },
     "annualChangeByPeriod": {
+      "sep2026": 138,
       "jun2026": -23,
       "mar2026": 641
     },
-    "jun2025": 215,
     "sep2025": 357,
     "dec2025": 1444,
     "mar2026": 992,
     "jun2026": 165,
+    "sep2026": 849,
+    "jun2025": 215,
     "mar2025": 134
   },
   {
@@ -254,23 +293,27 @@ export const quantitySupplied = [
       477,
       303,
       91,
-      896
+      896,
+      943
     ],
-    "quarterChange": 885,
-    "annualChange": 76,
+    "quarterChange": 5,
+    "annualChange": 98,
     "quarterChangeByPeriod": {
+      "sep2026": 5,
       "jun2026": 885,
       "mar2026": -70
     },
     "annualChangeByPeriod": {
+      "sep2026": 98,
       "jun2026": 76,
       "mar2026": 52
     },
-    "jun2025": 508,
     "sep2025": 477,
     "dec2025": 303,
     "mar2026": 91,
     "jun2026": 896,
+    "sep2026": 943,
+    "jun2025": 508,
     "mar2025": 60
   },
   {
@@ -281,23 +324,27 @@ export const quantitySupplied = [
       398,
       829,
       666,
-      296
+      296,
+      241
     ],
-    "quarterChange": -56,
-    "annualChange": -54,
+    "quarterChange": -19,
+    "annualChange": -39,
     "quarterChangeByPeriod": {
+      "sep2026": -19,
       "jun2026": -56,
       "mar2026": -20
     },
     "annualChangeByPeriod": {
+      "sep2026": -39,
       "jun2026": -54,
       "mar2026": 208
     },
-    "jun2025": 648,
     "sep2025": 398,
     "dec2025": 829,
     "mar2026": 666,
     "jun2026": 296,
+    "sep2026": 241,
+    "jun2025": 648,
     "mar2025": 216
   },
   {
@@ -308,23 +355,27 @@ export const quantitySupplied = [
       581,
       793,
       1541,
-      550
+      550,
+      690
     ],
-    "quarterChange": -64,
-    "annualChange": -28,
+    "quarterChange": 25,
+    "annualChange": 19,
     "quarterChangeByPeriod": {
+      "sep2026": 25,
       "jun2026": -64,
       "mar2026": 94
     },
     "annualChangeByPeriod": {
+      "sep2026": 19,
       "jun2026": -28,
       "mar2026": 284
     },
-    "jun2025": 768,
     "sep2025": 581,
     "dec2025": 793,
     "mar2026": 1541,
     "jun2026": 550,
+    "sep2026": 690,
+    "jun2025": 768,
     "mar2025": 401
   },
   {
@@ -335,24 +386,28 @@ export const quantitySupplied = [
       364,
       630,
       387,
-      233
+      233,
+      349
     ],
-    "quarterChange": -40,
-    "annualChange": 5,
+    "quarterChange": 50,
+    "annualChange": -4,
     "quarterChangeByPeriod": {
+      "sep2026": 50,
       "jun2026": -40,
       "mar2026": -38
     },
     "annualChangeByPeriod": {
+      "sep2026": -4,
       "jun2026": 5,
       "mar2026": 161
     },
     "group": true,
-    "jun2025": 221,
     "sep2025": 364,
     "dec2025": 630,
     "mar2026": 387,
     "jun2026": 233,
+    "sep2026": 349,
+    "jun2025": 221,
     "mar2025": 149
   },
   {
@@ -363,23 +418,27 @@ export const quantitySupplied = [
       709,
       1072,
       885,
-      455
+      455,
+      442
     ],
-    "quarterChange": -49,
-    "annualChange": 2,
+    "quarterChange": -3,
+    "annualChange": -38,
     "quarterChangeByPeriod": {
+      "sep2026": -3,
       "jun2026": -49,
       "mar2026": -17
     },
     "annualChangeByPeriod": {
+      "sep2026": -38,
       "jun2026": 2,
       "mar2026": 631
     },
-    "jun2025": 446,
     "sep2025": 709,
     "dec2025": 1072,
     "mar2026": 885,
     "jun2026": 455,
+    "sep2026": 442,
+    "jun2025": 446,
     "mar2025": 121
   },
   {
@@ -390,23 +449,27 @@ export const quantitySupplied = [
       485,
       751,
       327,
-      284
+      284,
+      417
     ],
-    "quarterChange": -13,
-    "annualChange": -26,
+    "quarterChange": 47,
+    "annualChange": -14,
     "quarterChangeByPeriod": {
+      "sep2026": 47,
       "jun2026": -13,
       "mar2026": -56
     },
     "annualChangeByPeriod": {
+      "sep2026": -14,
       "jun2026": -26,
       "mar2026": 250
     },
-    "jun2025": 383,
     "sep2025": 485,
     "dec2025": 751,
     "mar2026": 327,
     "jun2026": 284,
+    "sep2026": 417,
+    "jun2025": 383,
     "mar2025": 94
   },
   {
@@ -417,23 +480,27 @@ export const quantitySupplied = [
       156,
       577,
       243,
-      111
+      111,
+      433
     ],
-    "quarterChange": -54,
-    "annualChange": 292,
+    "quarterChange": 290,
+    "annualChange": 178,
     "quarterChangeByPeriod": {
+      "sep2026": 290,
       "jun2026": -54,
       "mar2026": -58
     },
     "annualChangeByPeriod": {
+      "sep2026": 178,
       "jun2026": 292,
       "mar2026": -23
     },
-    "jun2025": 28,
     "sep2025": 156,
     "dec2025": 577,
     "mar2026": 243,
     "jun2026": 111,
+    "sep2026": 433,
+    "jun2025": 28,
     "mar2025": 315
   },
   {
@@ -444,23 +511,27 @@ export const quantitySupplied = [
       106,
       117,
       94,
-      80
+      80,
+      102
     ],
-    "quarterChange": -15,
-    "annualChange": 188,
+    "quarterChange": 27,
+    "annualChange": -4,
     "quarterChangeByPeriod": {
+      "sep2026": 27,
       "jun2026": -15,
       "mar2026": -20
     },
     "annualChangeByPeriod": {
+      "sep2026": -4,
       "jun2026": 188,
       "mar2026": 47
     },
-    "jun2025": 28,
     "sep2025": 106,
     "dec2025": 117,
     "mar2026": 94,
     "jun2026": 80,
+    "sep2026": 102,
+    "jun2025": 28,
     "mar2025": 64
   },
   {
@@ -471,24 +542,28 @@ export const quantitySupplied = [
       130,
       109,
       31,
-      49
+      49,
+      225
     ],
-    "quarterChange": 56,
-    "annualChange": -6,
+    "quarterChange": 362,
+    "annualChange": 73,
     "quarterChangeByPeriod": {
+      "sep2026": 362,
       "jun2026": 56,
       "mar2026": -71
     },
     "annualChangeByPeriod": {
+      "sep2026": 73,
       "jun2026": -6,
       "mar2026": 49
     },
     "group": true,
-    "jun2025": 52,
     "sep2025": 130,
     "dec2025": 109,
     "mar2026": 31,
     "jun2026": 49,
+    "sep2026": 225,
+    "jun2025": 52,
     "mar2025": 21
   },
   {
@@ -499,23 +574,27 @@ export const quantitySupplied = [
       303,
       201,
       3,
-      16
+      16,
+      559
     ],
-    "quarterChange": 433,
-    "annualChange": -41,
+    "quarterChange": 3469,
+    "annualChange": 85,
     "quarterChangeByPeriod": {
+      "sep2026": 3469,
       "jun2026": 433,
       "mar2026": -99
     },
     "annualChangeByPeriod": {
+      "sep2026": 85,
       "jun2026": -41,
       "mar2026": 1000
     },
-    "jun2025": 26,
     "sep2025": 303,
     "dec2025": 201,
     "mar2026": 3,
     "jun2026": 16,
+    "sep2026": 559,
+    "jun2025": 26,
     "mar2025": 0
   },
   {
@@ -526,23 +605,27 @@ export const quantitySupplied = [
       28,
       55,
       0,
-      0
+      0,
+      38
     ],
-    "quarterChange": 0,
-    "annualChange": 0,
+    "quarterChange": null,
+    "annualChange": 39,
     "quarterChangeByPeriod": {
+      "sep2026": null,
       "jun2026": 0,
       "mar2026": -100
     },
     "annualChangeByPeriod": {
+      "sep2026": 39,
       "jun2026": 0,
       "mar2026": -100
     },
-    "jun2025": 0,
     "sep2025": 28,
     "dec2025": 55,
     "mar2026": 0,
     "jun2026": 0,
+    "sep2026": 38,
+    "jun2025": 0,
     "mar2025": 0
   },
   {
@@ -553,23 +636,27 @@ export const quantitySupplied = [
       10,
       15,
       5,
-      10
+      10,
+      53
     ],
-    "quarterChange": 79,
-    "annualChange": 353,
+    "quarterChange": 449,
+    "annualChange": 435,
     "quarterChangeByPeriod": {
+      "sep2026": 449,
       "jun2026": 79,
       "mar2026": -64
     },
     "annualChangeByPeriod": {
+      "sep2026": 435,
       "jun2026": 353,
       "mar2026": 100
     },
-    "jun2025": 2,
     "sep2025": 10,
     "dec2025": 15,
     "mar2026": 5,
     "jun2026": 10,
+    "sep2026": 53,
+    "jun2025": 2,
     "mar2025": 0
   },
   {
@@ -580,23 +667,27 @@ export const quantitySupplied = [
       108,
       53,
       42,
-      68
+      68,
+      383
     ],
-    "quarterChange": 60,
-    "annualChange": -3,
+    "quarterChange": 466,
+    "annualChange": 254,
     "quarterChangeByPeriod": {
+      "sep2026": 466,
       "jun2026": 60,
       "mar2026": -20
     },
     "annualChangeByPeriod": {
+      "sep2026": 254,
       "jun2026": -3,
       "mar2026": 17
     },
-    "jun2025": 70,
     "sep2025": 108,
     "dec2025": 53,
     "mar2026": 42,
     "jun2026": 68,
+    "sep2026": 383,
+    "jun2025": 70,
     "mar2025": 36
   },
   {
@@ -607,23 +698,27 @@ export const quantitySupplied = [
       153,
       146,
       52,
-      181
+      181,
+      195
     ],
-    "quarterChange": 250,
-    "annualChange": 28,
+    "quarterChange": 7,
+    "annualChange": 27,
     "quarterChangeByPeriod": {
+      "sep2026": 7,
       "jun2026": 250,
       "mar2026": -64
     },
     "annualChangeByPeriod": {
+      "sep2026": 27,
       "jun2026": 28,
       "mar2026": 45
     },
-    "jun2025": 141,
     "sep2025": 153,
     "dec2025": 146,
     "mar2026": 52,
     "jun2026": 181,
+    "sep2026": 195,
+    "jun2025": 141,
     "mar2025": 36
   },
   {
@@ -634,23 +729,27 @@ export const quantitySupplied = [
       251,
       127,
       9,
-      61
+      61,
+      308
     ],
-    "quarterChange": 595,
-    "annualChange": -27,
+    "quarterChange": 408,
+    "annualChange": 23,
     "quarterChangeByPeriod": {
+      "sep2026": 408,
       "jun2026": 595,
       "mar2026": -93
     },
     "annualChangeByPeriod": {
+      "sep2026": 23,
       "jun2026": -27,
       "mar2026": -89
     },
-    "jun2025": 84,
     "sep2025": 251,
     "dec2025": 127,
     "mar2026": 9,
     "jun2026": 61,
+    "sep2026": 308,
+    "jun2025": 84,
     "mar2025": 81
   },
   {
@@ -661,23 +760,27 @@ export const quantitySupplied = [
       90,
       144,
       146,
-      78
+      78,
+      58
     ],
-    "quarterChange": -46,
-    "annualChange": -30,
+    "quarterChange": -26,
+    "annualChange": -35,
     "quarterChangeByPeriod": {
+      "sep2026": -26,
       "jun2026": -46,
       "mar2026": 2
     },
     "annualChangeByPeriod": {
+      "sep2026": -35,
       "jun2026": -30,
       "mar2026": 305
     },
-    "jun2025": 111,
     "sep2025": 90,
     "dec2025": 144,
     "mar2026": 146,
     "jun2026": 78,
+    "sep2026": 58,
+    "jun2025": 111,
     "mar2025": 36
   },
   {
@@ -688,23 +791,27 @@ export const quantitySupplied = [
       39,
       35,
       0,
-      7
+      7,
+      77
     ],
-    "quarterChange": 100,
-    "annualChange": -12,
+    "quarterChange": 1011,
+    "annualChange": 96,
     "quarterChangeByPeriod": {
+      "sep2026": 1011,
       "jun2026": 100,
       "mar2026": -100
     },
     "annualChangeByPeriod": {
+      "sep2026": 96,
       "jun2026": -12,
       "mar2026": -100
     },
-    "jun2025": 8,
     "sep2025": 39,
     "dec2025": 35,
     "mar2026": 0,
     "jun2026": 7,
+    "sep2026": 77,
+    "jun2025": 8,
     "mar2025": 0
   },
   {
@@ -715,23 +822,27 @@ export const quantitySupplied = [
       192,
       203,
       25,
-      19
+      19,
+      354
     ],
-    "quarterChange": -24,
-    "annualChange": -28,
+    "quarterChange": 1799,
+    "annualChange": 84,
     "quarterChangeByPeriod": {
+      "sep2026": 1799,
       "jun2026": -24,
       "mar2026": -88
     },
     "annualChangeByPeriod": {
+      "sep2026": 84,
       "jun2026": -28,
       "mar2026": 100
     },
-    "jun2025": 26,
     "sep2025": 192,
     "dec2025": 203,
     "mar2026": 25,
     "jun2026": 19,
+    "sep2026": 354,
+    "jun2025": 26,
     "mar2025": 0
   }
 ]
@@ -745,24 +856,28 @@ export const averagePrice = [
       173,
       149,
       160,
-      170
+      170,
+      171
     ],
-    "quarterChange": 6,
-    "annualChange": 13,
+    "quarterChange": 0,
+    "annualChange": -1,
     "quarterChangeByPeriod": {
+      "sep2026": 0,
       "jun2026": 6,
       "mar2026": 7
     },
     "annualChangeByPeriod": {
+      "sep2026": -1,
       "jun2026": 13,
       "mar2026": -14
     },
     "group": true,
-    "jun2025": 150,
     "sep2025": 173,
     "dec2025": 149,
     "mar2026": 160,
     "jun2026": 170,
+    "sep2026": 171,
+    "jun2025": 150,
     "mar2025": 187
   },
   {
@@ -773,23 +888,27 @@ export const averagePrice = [
       158,
       156,
       184,
-      169
+      169,
+      175
     ],
-    "quarterChange": -8,
-    "annualChange": 16,
+    "quarterChange": 3,
+    "annualChange": 11,
     "quarterChangeByPeriod": {
+      "sep2026": 3,
       "jun2026": -8,
       "mar2026": 18
     },
     "annualChangeByPeriod": {
+      "sep2026": 11,
       "jun2026": 16,
       "mar2026": 40
     },
-    "jun2025": 145,
     "sep2025": 158,
     "dec2025": 156,
     "mar2026": 184,
     "jun2026": 169,
+    "sep2026": 175,
+    "jun2025": 145,
     "mar2025": 132
   },
   {
@@ -800,23 +919,27 @@ export const averagePrice = [
       194,
       233,
       296,
-      225
+      225,
+      256
     ],
-    "quarterChange": -24,
-    "annualChange": 7,
+    "quarterChange": 14,
+    "annualChange": 32,
     "quarterChangeByPeriod": {
+      "sep2026": 14,
       "jun2026": -24,
       "mar2026": 27
     },
     "annualChangeByPeriod": {
+      "sep2026": 32,
       "jun2026": 7,
       "mar2026": 76
     },
-    "jun2025": 209,
     "sep2025": 194,
     "dec2025": 233,
     "mar2026": 296,
     "jun2026": 225,
+    "sep2026": 256,
+    "jun2025": 209,
     "mar2025": 168
   },
   {
@@ -827,23 +950,27 @@ export const averagePrice = [
       93,
       61,
       67,
+      70,
       70
     ],
-    "quarterChange": 4,
-    "annualChange": 8,
+    "quarterChange": 0,
+    "annualChange": -25,
     "quarterChangeByPeriod": {
+      "sep2026": 0,
       "jun2026": 4,
       "mar2026": 10
     },
     "annualChangeByPeriod": {
+      "sep2026": -25,
       "jun2026": 8,
       "mar2026": -54
     },
-    "jun2025": 65,
     "sep2025": 93,
     "dec2025": 61,
     "mar2026": 67,
     "jun2026": 70,
+    "sep2026": 70,
+    "jun2025": 65,
     "mar2025": 144
   },
   {
@@ -854,23 +981,27 @@ export const averagePrice = [
       158,
       124,
       135,
-      176
+      176,
+      166
     ],
-    "quarterChange": 30,
-    "annualChange": 20,
+    "quarterChange": -6,
+    "annualChange": 5,
     "quarterChangeByPeriod": {
+      "sep2026": -6,
       "jun2026": 30,
       "mar2026": 9
     },
     "annualChangeByPeriod": {
+      "sep2026": 5,
       "jun2026": 20,
       "mar2026": -22
     },
-    "jun2025": 147,
     "sep2025": 158,
     "dec2025": 124,
     "mar2026": 135,
     "jun2026": 176,
+    "sep2026": 166,
+    "jun2025": 147,
     "mar2025": 172
   },
   {
@@ -881,23 +1012,27 @@ export const averagePrice = [
       354,
       275,
       286,
-      325
+      325,
+      313
     ],
-    "quarterChange": 14,
-    "annualChange": -1,
+    "quarterChange": -4,
+    "annualChange": -12,
     "quarterChangeByPeriod": {
+      "sep2026": -4,
       "jun2026": 14,
       "mar2026": 4
     },
     "annualChangeByPeriod": {
+      "sep2026": -12,
       "jun2026": -1,
       "mar2026": -28
     },
-    "jun2025": 328,
     "sep2025": 354,
     "dec2025": 275,
     "mar2026": 286,
     "jun2026": 325,
+    "sep2026": 313,
+    "jun2025": 328,
     "mar2025": 398
   },
   {
@@ -908,23 +1043,27 @@ export const averagePrice = [
       139,
       93,
       68,
-      93
+      93,
+      119
     ],
-    "quarterChange": 36,
-    "annualChange": 13,
+    "quarterChange": 28,
+    "annualChange": -14,
     "quarterChangeByPeriod": {
+      "sep2026": 28,
       "jun2026": 36,
       "mar2026": -27
     },
     "annualChangeByPeriod": {
+      "sep2026": -14,
       "jun2026": 13,
       "mar2026": -50
     },
-    "jun2025": 82,
     "sep2025": 139,
     "dec2025": 93,
     "mar2026": 68,
     "jun2026": 93,
+    "sep2026": 119,
+    "jun2025": 82,
     "mar2025": 136
   },
   {
@@ -935,23 +1074,27 @@ export const averagePrice = [
       117,
       101,
       84,
-      134
+      134,
+      99
     ],
-    "quarterChange": 61,
-    "annualChange": 75,
+    "quarterChange": -26,
+    "annualChange": -15,
     "quarterChangeByPeriod": {
+      "sep2026": -26,
       "jun2026": 61,
       "mar2026": -17
     },
     "annualChangeByPeriod": {
+      "sep2026": -15,
       "jun2026": 75,
       "mar2026": -46
     },
-    "jun2025": 77,
     "sep2025": 117,
     "dec2025": 101,
     "mar2026": 84,
     "jun2026": 134,
+    "sep2026": 99,
+    "jun2025": 77,
     "mar2025": 155
   },
   {
@@ -962,24 +1105,28 @@ export const averagePrice = [
       193,
       202,
       235,
-      261
+      261,
+      219
     ],
-    "quarterChange": 11,
-    "annualChange": 23,
+    "quarterChange": -16,
+    "annualChange": 14,
     "quarterChangeByPeriod": {
+      "sep2026": -16,
       "jun2026": 11,
       "mar2026": 16
     },
     "annualChangeByPeriod": {
+      "sep2026": 14,
       "jun2026": 23,
       "mar2026": 36
     },
     "group": true,
-    "jun2025": 212,
     "sep2025": 193,
     "dec2025": 202,
     "mar2026": 235,
     "jun2026": 261,
+    "sep2026": 219,
+    "jun2025": 212,
     "mar2025": 173
   },
   {
@@ -990,23 +1137,27 @@ export const averagePrice = [
       183,
       130,
       82,
-      266
+      266,
+      143
     ],
-    "quarterChange": 226,
-    "annualChange": 43,
+    "quarterChange": -46,
+    "annualChange": -22,
     "quarterChangeByPeriod": {
+      "sep2026": -46,
       "jun2026": 226,
       "mar2026": -37
     },
     "annualChangeByPeriod": {
+      "sep2026": -22,
       "jun2026": 43,
       "mar2026": -47
     },
-    "jun2025": 187,
     "sep2025": 183,
     "dec2025": 130,
     "mar2026": 82,
     "jun2026": 266,
+    "sep2026": 143,
+    "jun2025": 187,
     "mar2025": 153
   },
   {
@@ -1017,23 +1168,27 @@ export const averagePrice = [
       107,
       117,
       79,
-      108
+      108,
+      110
     ],
-    "quarterChange": 37,
-    "annualChange": 5,
+    "quarterChange": 2,
+    "annualChange": 2,
     "quarterChangeByPeriod": {
+      "sep2026": 2,
       "jun2026": 37,
       "mar2026": -33
     },
     "annualChangeByPeriod": {
+      "sep2026": 2,
       "jun2026": 5,
       "mar2026": -31
     },
-    "jun2025": 102,
     "sep2025": 107,
     "dec2025": 117,
     "mar2026": 79,
     "jun2026": 108,
+    "sep2026": 110,
+    "jun2025": 102,
     "mar2025": 113
   },
   {
@@ -1044,23 +1199,27 @@ export const averagePrice = [
       253,
       327,
       579,
-      439
+      439,
+      342
     ],
-    "quarterChange": -24,
-    "annualChange": 46,
+    "quarterChange": -22,
+    "annualChange": 35,
     "quarterChangeByPeriod": {
+      "sep2026": -22,
       "jun2026": -24,
       "mar2026": 77
     },
     "annualChangeByPeriod": {
+      "sep2026": 35,
       "jun2026": 46,
       "mar2026": 114
     },
-    "jun2025": 300,
     "sep2025": 253,
     "dec2025": 327,
     "mar2026": 579,
     "jun2026": 439,
+    "sep2026": 342,
+    "jun2025": 300,
     "mar2025": 270
   },
   {
@@ -1071,23 +1230,27 @@ export const averagePrice = [
       227,
       234,
       203,
-      230
+      230,
+      282
     ],
-    "quarterChange": 13,
-    "annualChange": -12,
+    "quarterChange": 23,
+    "annualChange": 24,
     "quarterChangeByPeriod": {
+      "sep2026": 23,
       "jun2026": 13,
       "mar2026": -14
     },
     "annualChangeByPeriod": {
+      "sep2026": 24,
       "jun2026": -12,
       "mar2026": 32
     },
-    "jun2025": 260,
     "sep2025": 227,
     "dec2025": 234,
     "mar2026": 203,
     "jun2026": 230,
+    "sep2026": 282,
+    "jun2025": 260,
     "mar2025": 154
   },
   {
@@ -1098,24 +1261,28 @@ export const averagePrice = [
       311,
       334,
       351,
-      284
+      284,
+      301
     ],
-    "quarterChange": -19,
-    "annualChange": -18,
+    "quarterChange": 6,
+    "annualChange": -3,
     "quarterChangeByPeriod": {
+      "sep2026": 6,
       "jun2026": -19,
       "mar2026": 5
     },
     "annualChangeByPeriod": {
+      "sep2026": -3,
       "jun2026": -18,
       "mar2026": 6
     },
     "group": true,
-    "jun2025": 348,
     "sep2025": 311,
     "dec2025": 334,
     "mar2026": 351,
     "jun2026": 284,
+    "sep2026": 301,
+    "jun2025": 348,
     "mar2025": 332
   },
   {
@@ -1126,23 +1293,27 @@ export const averagePrice = [
       176,
       331,
       474,
-      372
+      372,
+      283
     ],
-    "quarterChange": -21,
-    "annualChange": 58,
+    "quarterChange": -24,
+    "annualChange": 61,
     "quarterChangeByPeriod": {
+      "sep2026": -24,
       "jun2026": -21,
       "mar2026": 43
     },
     "annualChangeByPeriod": {
+      "sep2026": 61,
       "jun2026": 58,
       "mar2026": 100
     },
-    "jun2025": 235,
     "sep2025": 176,
     "dec2025": 331,
     "mar2026": 474,
     "jun2026": 372,
+    "sep2026": 283,
+    "jun2025": 235,
     "mar2025": 0
   },
   {
@@ -1153,23 +1324,27 @@ export const averagePrice = [
       339,
       406,
       0,
-      0
+      0,
+      291
     ],
-    "quarterChange": 0,
-    "annualChange": 0,
+    "quarterChange": null,
+    "annualChange": -14,
     "quarterChangeByPeriod": {
+      "sep2026": null,
       "jun2026": 0,
       "mar2026": -100
     },
     "annualChangeByPeriod": {
+      "sep2026": -14,
       "jun2026": 0,
       "mar2026": -100
     },
-    "jun2025": 0,
     "sep2025": 339,
     "dec2025": 406,
     "mar2026": 0,
     "jun2026": 0,
+    "sep2026": 291,
+    "jun2025": 0,
     "mar2025": 0
   },
   {
@@ -1180,23 +1355,27 @@ export const averagePrice = [
       483,
       315,
       717,
-      329
+      329,
+      282
     ],
-    "quarterChange": -54,
-    "annualChange": -32,
+    "quarterChange": -14,
+    "annualChange": -42,
     "quarterChangeByPeriod": {
+      "sep2026": -14,
       "jun2026": -54,
       "mar2026": 128
     },
     "annualChangeByPeriod": {
+      "sep2026": -42,
       "jun2026": -32,
       "mar2026": 100
     },
-    "jun2025": 484,
     "sep2025": 483,
     "dec2025": 315,
     "mar2026": 717,
     "jun2026": 329,
+    "sep2026": 282,
+    "jun2025": 484,
     "mar2025": 0
   },
   {
@@ -1207,23 +1386,27 @@ export const averagePrice = [
       213,
       243,
       687,
-      424
+      424,
+      255
     ],
-    "quarterChange": -38,
-    "annualChange": 11,
+    "quarterChange": -40,
+    "annualChange": 19,
     "quarterChangeByPeriod": {
+      "sep2026": -40,
       "jun2026": -38,
       "mar2026": 183
     },
     "annualChangeByPeriod": {
+      "sep2026": 19,
       "jun2026": 11,
       "mar2026": -35
     },
-    "jun2025": 380,
     "sep2025": 213,
     "dec2025": 243,
     "mar2026": 687,
     "jun2026": 424,
+    "sep2026": 255,
+    "jun2025": 380,
     "mar2025": 1061
   },
   {
@@ -1234,23 +1417,27 @@ export const averagePrice = [
       289,
       457,
       417,
-      366
+      366,
+      407
     ],
-    "quarterChange": -12,
-    "annualChange": 16,
+    "quarterChange": 11,
+    "annualChange": 41,
     "quarterChangeByPeriod": {
+      "sep2026": 11,
       "jun2026": -12,
       "mar2026": -9
     },
     "annualChangeByPeriod": {
+      "sep2026": 41,
       "jun2026": 16,
       "mar2026": -51
     },
-    "jun2025": 315,
     "sep2025": 289,
     "dec2025": 457,
     "mar2026": 417,
     "jun2026": 366,
+    "sep2026": 407,
+    "jun2025": 315,
     "mar2025": 852
   },
   {
@@ -1261,23 +1448,27 @@ export const averagePrice = [
       207,
       228,
       119,
-      227
+      227,
+      150
     ],
-    "quarterChange": 90,
-    "annualChange": 94,
+    "quarterChange": -34,
+    "annualChange": -27,
     "quarterChangeByPeriod": {
+      "sep2026": -34,
       "jun2026": 90,
       "mar2026": -48
     },
     "annualChangeByPeriod": {
+      "sep2026": -27,
       "jun2026": 94,
       "mar2026": -77
     },
-    "jun2025": 117,
     "sep2025": 207,
     "dec2025": 228,
     "mar2026": 119,
     "jun2026": 227,
+    "sep2026": 150,
+    "jun2025": 117,
     "mar2025": 517
   },
   {
@@ -1288,23 +1479,27 @@ export const averagePrice = [
       222,
       228,
       159,
-      301
+      301,
+      282
     ],
-    "quarterChange": 89,
-    "annualChange": 64,
+    "quarterChange": -6,
+    "annualChange": 27,
     "quarterChangeByPeriod": {
+      "sep2026": -6,
       "jun2026": 89,
       "mar2026": -30
     },
     "annualChangeByPeriod": {
+      "sep2026": 27,
       "jun2026": 64,
       "mar2026": -71
     },
-    "jun2025": 183,
     "sep2025": 222,
     "dec2025": 228,
     "mar2026": 159,
     "jun2026": 301,
+    "sep2026": 282,
+    "jun2025": 183,
     "mar2025": 556
   },
   {
@@ -1315,23 +1510,27 @@ export const averagePrice = [
       419,
       408,
       0,
-      225
+      225,
+      394
     ],
-    "quarterChange": 100,
-    "annualChange": -57,
+    "quarterChange": 75,
+    "annualChange": -6,
     "quarterChangeByPeriod": {
+      "sep2026": 75,
       "jun2026": 100,
       "mar2026": -100
     },
     "annualChangeByPeriod": {
+      "sep2026": -6,
       "jun2026": -57,
       "mar2026": -100
     },
-    "jun2025": 520,
     "sep2025": 419,
     "dec2025": 408,
     "mar2026": 0,
     "jun2026": 225,
+    "sep2026": 394,
+    "jun2025": 520,
     "mar2025": 0
   },
   {
@@ -1342,23 +1541,27 @@ export const averagePrice = [
       450,
       388,
       585,
-      312
+      312,
+      362
     ],
-    "quarterChange": -47,
-    "annualChange": -65,
+    "quarterChange": 16,
+    "annualChange": -19,
     "quarterChangeByPeriod": {
+      "sep2026": 16,
       "jun2026": -47,
       "mar2026": 51
     },
     "annualChangeByPeriod": {
+      "sep2026": -19,
       "jun2026": -65,
       "mar2026": 100
     },
-    "jun2025": 901,
     "sep2025": 450,
     "dec2025": 388,
     "mar2026": 585,
     "jun2026": 312,
+    "sep2026": 362,
+    "jun2025": 901,
     "mar2025": 0
   }
 ]
@@ -1372,24 +1575,28 @@ export const valueOfSupplies = [
       608,
       657,
       545,
-      802
+      802,
+      1088
     ],
-    "quarterChange": 47,
-    "annualChange": 47,
+    "quarterChange": 36,
+    "annualChange": 79,
     "quarterChangeByPeriod": {
+      "sep2026": 36,
       "jun2026": 47,
       "mar2026": -17
     },
     "annualChangeByPeriod": {
+      "sep2026": 79,
       "jun2026": 47,
       "mar2026": 178
     },
     "group": true,
-    "jun2025": 545,
     "sep2025": 608,
     "dec2025": 657,
     "mar2026": 545,
     "jun2026": 802,
+    "sep2026": 1088,
+    "jun2025": 545,
     "mar2025": 196
   },
   {
@@ -1400,23 +1607,27 @@ export const valueOfSupplies = [
       36,
       62,
       33,
-      54
+      54,
+      79
     ],
-    "quarterChange": 64,
-    "annualChange": 45,
+    "quarterChange": 48,
+    "annualChange": 118,
     "quarterChangeByPeriod": {
+      "sep2026": 48,
       "jun2026": 64,
       "mar2026": -47
     },
     "annualChangeByPeriod": {
+      "sep2026": 118,
       "jun2026": 45,
       "mar2026": 110
     },
-    "jun2025": 37,
     "sep2025": 36,
     "dec2025": 62,
     "mar2026": 33,
     "jun2026": 54,
+    "sep2026": 79,
+    "jun2025": 37,
     "mar2025": 16
   },
   {
@@ -1427,23 +1638,27 @@ export const valueOfSupplies = [
       185,
       153,
       158,
-      302
+      302,
+      446
     ],
-    "quarterChange": 91,
-    "annualChange": 90,
+    "quarterChange": 48,
+    "annualChange": 141,
     "quarterChangeByPeriod": {
+      "sep2026": 48,
       "jun2026": 91,
       "mar2026": 3
     },
     "annualChangeByPeriod": {
+      "sep2026": 141,
       "jun2026": 90,
       "mar2026": 685
     },
-    "jun2025": 159,
     "sep2025": 185,
     "dec2025": 153,
     "mar2026": 158,
     "jun2026": 302,
+    "sep2026": 446,
+    "jun2025": 159,
     "mar2025": 20
   },
   {
@@ -1454,23 +1669,27 @@ export const valueOfSupplies = [
       38,
       22,
       20,
-      24
+      24,
+      30
     ],
-    "quarterChange": 23,
-    "annualChange": -37,
+    "quarterChange": 21,
+    "annualChange": -22,
     "quarterChangeByPeriod": {
+      "sep2026": 21,
       "jun2026": 23,
       "mar2026": -11
     },
     "annualChangeByPeriod": {
+      "sep2026": -22,
       "jun2026": -37,
       "mar2026": -9
     },
-    "jun2025": 39,
     "sep2025": 38,
     "dec2025": 22,
     "mar2026": 20,
     "jun2026": 24,
+    "sep2026": 30,
+    "jun2025": 39,
     "mar2025": 22
   },
   {
@@ -1481,23 +1700,27 @@ export const valueOfSupplies = [
       57,
       180,
       134,
-      29
+      29,
+      140
     ],
-    "quarterChange": -78,
-    "annualChange": -8,
+    "quarterChange": 384,
+    "annualChange": 148,
     "quarterChangeByPeriod": {
+      "sep2026": 384,
       "jun2026": -78,
       "mar2026": -25
     },
     "annualChangeByPeriod": {
+      "sep2026": 148,
       "jun2026": -8,
       "mar2026": 482
     },
-    "jun2025": 32,
     "sep2025": 57,
     "dec2025": 180,
     "mar2026": 134,
     "jun2026": 29,
+    "sep2026": 140,
+    "jun2025": 32,
     "mar2025": 23
   },
   {
@@ -1508,23 +1731,27 @@ export const valueOfSupplies = [
       169,
       83,
       26,
-      291
+      291,
+      295
     ],
-    "quarterChange": 1019,
+    "quarterChange": 1,
     "annualChange": 75,
     "quarterChangeByPeriod": {
+      "sep2026": 1,
       "jun2026": 1019,
       "mar2026": -69
     },
     "annualChangeByPeriod": {
+      "sep2026": 75,
       "jun2026": 75,
       "mar2026": 9
     },
-    "jun2025": 166,
     "sep2025": 169,
     "dec2025": 83,
     "mar2026": 26,
     "jun2026": 291,
+    "sep2026": 295,
+    "jun2025": 166,
     "mar2025": 24
   },
   {
@@ -1535,23 +1762,27 @@ export const valueOfSupplies = [
       55,
       77,
       46,
-      28
+      28,
+      29
     ],
-    "quarterChange": -40,
+    "quarterChange": 5,
     "annualChange": -48,
     "quarterChangeByPeriod": {
+      "sep2026": 5,
       "jun2026": -40,
       "mar2026": -41
     },
     "annualChangeByPeriod": {
+      "sep2026": -48,
       "jun2026": -48,
       "mar2026": 55
     },
-    "jun2025": 53,
     "sep2025": 55,
     "dec2025": 77,
     "mar2026": 46,
     "jun2026": 28,
+    "sep2026": 29,
+    "jun2025": 53,
     "mar2025": 29
   },
   {
@@ -1562,23 +1793,27 @@ export const valueOfSupplies = [
       68,
       80,
       129,
-      74
+      74,
+      68
     ],
-    "quarterChange": -43,
-    "annualChange": 25,
+    "quarterChange": -7,
+    "annualChange": 0,
     "quarterChangeByPeriod": {
+      "sep2026": -7,
       "jun2026": -43,
       "mar2026": 61
     },
     "annualChangeByPeriod": {
+      "sep2026": 0,
       "jun2026": 25,
       "mar2026": 106
     },
-    "jun2025": 59,
     "sep2025": 68,
     "dec2025": 80,
     "mar2026": 129,
     "jun2026": 74,
+    "sep2026": 68,
+    "jun2025": 59,
     "mar2025": 62
   },
   {
@@ -1589,24 +1824,28 @@ export const valueOfSupplies = [
       245,
       444,
       257,
-      219
+      219,
+      286
     ],
-    "quarterChange": -15,
-    "annualChange": 58,
+    "quarterChange": 31,
+    "annualChange": 16,
     "quarterChangeByPeriod": {
+      "sep2026": 31,
       "jun2026": -15,
       "mar2026": -42
     },
     "annualChangeByPeriod": {
+      "sep2026": 16,
       "jun2026": 58,
       "mar2026": 107
     },
     "group": true,
-    "jun2025": 138,
     "sep2025": 245,
     "dec2025": 444,
     "mar2026": 257,
     "jun2026": 219,
+    "sep2026": 286,
+    "jun2025": 138,
     "mar2025": 124
   },
   {
@@ -1617,23 +1856,27 @@ export const valueOfSupplies = [
       130,
       139,
       72,
-      121
+      121,
+      63
     ],
-    "quarterChange": 67,
-    "annualChange": 45,
+    "quarterChange": -48,
+    "annualChange": -51,
     "quarterChangeByPeriod": {
+      "sep2026": -48,
       "jun2026": 67,
       "mar2026": -48
     },
     "annualChangeByPeriod": {
+      "sep2026": -51,
       "jun2026": 45,
       "mar2026": 290
     },
-    "jun2025": 83,
     "sep2025": 130,
     "dec2025": 139,
     "mar2026": 72,
     "jun2026": 121,
+    "sep2026": 63,
+    "jun2025": 83,
     "mar2025": 19
   },
   {
@@ -1644,23 +1887,27 @@ export const valueOfSupplies = [
       52,
       88,
       26,
-      31
+      31,
+      46
     ],
-    "quarterChange": 19,
-    "annualChange": -22,
+    "quarterChange": 49,
+    "annualChange": -12,
     "quarterChangeByPeriod": {
+      "sep2026": 49,
       "jun2026": 19,
       "mar2026": -71
     },
     "annualChangeByPeriod": {
+      "sep2026": -12,
       "jun2026": -22,
       "mar2026": 142
     },
-    "jun2025": 39,
     "sep2025": 52,
     "dec2025": 88,
     "mar2026": 26,
     "jun2026": 31,
+    "sep2026": 46,
+    "jun2025": 39,
     "mar2025": 11
   },
   {
@@ -1671,23 +1918,27 @@ export const valueOfSupplies = [
       39,
       189,
       140,
-      49
+      49,
+      148
     ],
-    "quarterChange": -65,
-    "annualChange": 474,
+    "quarterChange": 204,
+    "annualChange": 276,
     "quarterChangeByPeriod": {
+      "sep2026": 204,
       "jun2026": -65,
       "mar2026": -26
     },
     "annualChangeByPeriod": {
+      "sep2026": 276,
       "jun2026": 474,
       "mar2026": 65
     },
-    "jun2025": 8,
     "sep2025": 39,
     "dec2025": 189,
     "mar2026": 140,
     "jun2026": 49,
+    "sep2026": 148,
+    "jun2025": 8,
     "mar2025": 85
   },
   {
@@ -1698,23 +1949,27 @@ export const valueOfSupplies = [
       24,
       27,
       19,
-      18
+      18,
+      29
     ],
-    "quarterChange": -4,
-    "annualChange": 155,
+    "quarterChange": 57,
+    "annualChange": 20,
     "quarterChangeByPeriod": {
+      "sep2026": 57,
       "jun2026": -4,
       "mar2026": -30
     },
     "annualChangeByPeriod": {
+      "sep2026": 20,
       "jun2026": 155,
       "mar2026": 93
     },
-    "jun2025": 7,
     "sep2025": 24,
     "dec2025": 27,
     "mar2026": 19,
     "jun2026": 18,
+    "sep2026": 29,
+    "jun2025": 7,
     "mar2025": 10
   },
   {
@@ -1725,24 +1980,28 @@ export const valueOfSupplies = [
       310,
       328,
       95,
-      149
+      149,
+      583
     ],
-    "quarterChange": 57,
-    "annualChange": 9,
+    "quarterChange": 292,
+    "annualChange": 88,
     "quarterChangeByPeriod": {
+      "sep2026": 292,
       "jun2026": 57,
       "mar2026": -71
     },
     "annualChangeByPeriod": {
+      "sep2026": 88,
       "jun2026": 9,
       "mar2026": -28
     },
     "group": true,
-    "jun2025": 136,
     "sep2025": 310,
     "dec2025": 328,
     "mar2026": 95,
     "jun2026": 149,
+    "sep2026": 583,
+    "jun2025": 136,
     "mar2025": 131
   },
   {
@@ -1753,23 +2012,27 @@ export const valueOfSupplies = [
       53,
       67,
       1,
-      6
+      6,
+      158
     ],
-    "quarterChange": 319,
-    "annualChange": -6,
+    "quarterChange": 2617,
+    "annualChange": 197,
     "quarterChangeByPeriod": {
+      "sep2026": 2617,
       "jun2026": 319,
       "mar2026": -98
     },
     "annualChangeByPeriod": {
+      "sep2026": 197,
       "jun2026": -6,
       "mar2026": 100
     },
-    "jun2025": 6,
     "sep2025": 53,
     "dec2025": 67,
     "mar2026": 1,
     "jun2026": 6,
+    "sep2026": 158,
+    "jun2025": 6,
     "mar2025": 0
   },
   {
@@ -1780,23 +2043,27 @@ export const valueOfSupplies = [
       9,
       22,
       0,
-      0
+      0,
+      11
     ],
-    "quarterChange": 0,
-    "annualChange": 0,
+    "quarterChange": null,
+    "annualChange": 20,
     "quarterChangeByPeriod": {
+      "sep2026": null,
       "jun2026": 0,
       "mar2026": -100
     },
     "annualChangeByPeriod": {
+      "sep2026": 20,
       "jun2026": 0,
       "mar2026": -100
     },
-    "jun2025": 0,
     "sep2025": 9,
     "dec2025": 22,
     "mar2026": 0,
     "jun2026": 0,
+    "sep2026": 11,
+    "jun2025": 0,
     "mar2025": 0
   },
   {
@@ -1807,23 +2074,27 @@ export const valueOfSupplies = [
       5,
       5,
       4,
-      3
+      3,
+      15
     ],
-    "quarterChange": -18,
-    "annualChange": 207,
+    "quarterChange": 371,
+    "annualChange": 212,
     "quarterChangeByPeriod": {
+      "sep2026": 371,
       "jun2026": -18,
       "mar2026": -17
     },
     "annualChangeByPeriod": {
+      "sep2026": 212,
       "jun2026": 207,
       "mar2026": 100
     },
-    "jun2025": 1,
     "sep2025": 5,
     "dec2025": 5,
     "mar2026": 4,
     "jun2026": 3,
+    "sep2026": 15,
+    "jun2025": 1,
     "mar2025": 0
   },
   {
@@ -1834,23 +2105,27 @@ export const valueOfSupplies = [
       23,
       13,
       29,
-      29
+      29,
+      98
     ],
-    "quarterChange": -1,
-    "annualChange": 9,
+    "quarterChange": 240,
+    "annualChange": 323,
     "quarterChangeByPeriod": {
+      "sep2026": 240,
       "jun2026": -1,
       "mar2026": 126
     },
     "annualChangeByPeriod": {
+      "sep2026": 323,
       "jun2026": 9,
       "mar2026": -24
     },
-    "jun2025": 26,
     "sep2025": 23,
     "dec2025": 13,
     "mar2026": 29,
     "jun2026": 29,
+    "sep2026": 98,
+    "jun2025": 26,
     "mar2025": 38
   },
   {
@@ -1861,23 +2136,27 @@ export const valueOfSupplies = [
       44,
       67,
       22,
-      66
+      66,
+      79
     ],
-    "quarterChange": 208,
-    "annualChange": 49,
+    "quarterChange": 19,
+    "annualChange": 79,
     "quarterChangeByPeriod": {
+      "sep2026": 19,
       "jun2026": 208,
       "mar2026": -68
     },
     "annualChangeByPeriod": {
+      "sep2026": 79,
       "jun2026": 49,
       "mar2026": -29
     },
-    "jun2025": 45,
     "sep2025": 44,
     "dec2025": 67,
     "mar2026": 22,
     "jun2026": 66,
+    "sep2026": 79,
+    "jun2025": 45,
     "mar2025": 30
   },
   {
@@ -1888,23 +2167,27 @@ export const valueOfSupplies = [
       52,
       29,
       1,
-      14
+      14,
+      46
     ],
-    "quarterChange": 1220,
-    "annualChange": 41,
+    "quarterChange": 237,
+    "annualChange": -11,
     "quarterChangeByPeriod": {
+      "sep2026": 237,
       "jun2026": 1220,
       "mar2026": -96
     },
     "annualChangeByPeriod": {
+      "sep2026": -11,
       "jun2026": 41,
       "mar2026": -98
     },
-    "jun2025": 10,
     "sep2025": 52,
     "dec2025": 29,
     "mar2026": 1,
     "jun2026": 14,
+    "sep2026": 46,
+    "jun2025": 10,
     "mar2025": 42
   },
   {
@@ -1915,23 +2198,27 @@ export const valueOfSupplies = [
       20,
       33,
       23,
-      24
+      24,
+      16
     ],
-    "quarterChange": 2,
-    "annualChange": 16,
+    "quarterChange": -30,
+    "annualChange": -18,
     "quarterChangeByPeriod": {
+      "sep2026": -30,
       "jun2026": 2,
       "mar2026": -29
     },
     "annualChangeByPeriod": {
+      "sep2026": -18,
       "jun2026": 16,
       "mar2026": 16
     },
-    "jun2025": 20,
     "sep2025": 20,
     "dec2025": 33,
     "mar2026": 23,
     "jun2026": 24,
+    "sep2026": 16,
+    "jun2025": 20,
     "mar2025": 20
   },
   {
@@ -1942,23 +2229,27 @@ export const valueOfSupplies = [
       17,
       14,
       0,
-      2
+      2,
+      30
     ],
-    "quarterChange": 100,
-    "annualChange": -62,
+    "quarterChange": 1841,
+    "annualChange": 84,
     "quarterChangeByPeriod": {
+      "sep2026": 1841,
       "jun2026": 100,
       "mar2026": -100
     },
     "annualChangeByPeriod": {
+      "sep2026": 84,
       "jun2026": -62,
       "mar2026": -100
     },
-    "jun2025": 4,
     "sep2025": 17,
     "dec2025": 14,
     "mar2026": 0,
     "jun2026": 2,
+    "sep2026": 30,
+    "jun2025": 4,
     "mar2025": 0
   },
   {
@@ -1969,23 +2260,27 @@ export const valueOfSupplies = [
       87,
       79,
       14,
-      6
+      6,
+      128
     ],
-    "quarterChange": -60,
-    "annualChange": -75,
+    "quarterChange": 2102,
+    "annualChange": 48,
     "quarterChangeByPeriod": {
+      "sep2026": 2102,
       "jun2026": -60,
       "mar2026": -82
     },
     "annualChangeByPeriod": {
+      "sep2026": 48,
       "jun2026": -75,
       "mar2026": 100
     },
-    "jun2025": 23,
     "sep2025": 87,
     "dec2025": 79,
     "mar2026": 14,
     "jun2026": 6,
+    "sep2026": 128,
+    "jun2025": 23,
     "mar2025": 0
   },
   {
@@ -1996,23 +2291,27 @@ export const valueOfSupplies = [
       1163,
       1429,
       897,
-      1169
+      1169,
+      1956
     ],
-    "quarterChange": 30,
-    "annualChange": 43,
+    "quarterChange": 67,
+    "annualChange": 68,
     "quarterChangeByPeriod": {
+      "sep2026": 67,
       "jun2026": 30,
       "mar2026": -37
     },
     "annualChangeByPeriod": {
+      "sep2026": 68,
       "jun2026": 43,
       "mar2026": 99
     },
-    "jun2025": 819,
     "sep2025": 1163,
     "dec2025": 1429,
     "mar2026": 897,
     "jun2026": 1169,
+    "sep2026": 1956,
+    "jun2025": 819,
     "mar2025": 451
   }
 ]
@@ -2026,24 +2325,28 @@ export const volumeIndexData = [
       104,
       146,
       132,
-      120
+      120,
+      164
     ],
-    "quarterChange": -9,
-    "annualChange": 4,
+    "quarterChange": 36,
+    "annualChange": 57,
     "quarterChangeByPeriod": {
+      "sep2026": 36,
       "jun2026": -9,
       "mar2026": -10
     },
     "annualChangeByPeriod": {
+      "sep2026": 57,
       "jun2026": 4,
       "mar2026": 258
     },
     "group": true,
-    "jun2025": 115,
     "sep2025": 104,
     "dec2025": 146,
     "mar2026": 132,
     "jun2026": 120,
+    "sep2026": 164,
+    "jun2025": 115,
     "mar2025": 37
   },
   {
@@ -2054,23 +2357,27 @@ export const volumeIndexData = [
       310,
       533,
       239,
-      427
+      427,
+      611
     ],
-    "quarterChange": 78,
-    "annualChange": 25,
+    "quarterChange": 43,
+    "annualChange": 97,
     "quarterChangeByPeriod": {
+      "sep2026": 43,
       "jun2026": 78,
       "mar2026": -55
     },
     "annualChangeByPeriod": {
+      "sep2026": 97,
       "jun2026": 25,
       "mar2026": 50
     },
-    "jun2025": 341,
     "sep2025": 310,
     "dec2025": 533,
     "mar2026": 239,
     "jun2026": 427,
+    "sep2026": 611,
+    "jun2025": 341,
     "mar2025": 159
   },
   {
@@ -2081,23 +2388,27 @@ export const volumeIndexData = [
       173,
       119,
       97,
-      244
+      244,
+      317
     ],
-    "quarterChange": 151,
-    "annualChange": 77,
+    "quarterChange": 30,
+    "annualChange": 83,
     "quarterChangeByPeriod": {
+      "sep2026": 30,
       "jun2026": 151,
       "mar2026": -19
     },
     "annualChangeByPeriod": {
+      "sep2026": 83,
       "jun2026": 77,
       "mar2026": 346
     },
-    "jun2025": 138,
     "sep2025": 173,
     "dec2025": 119,
     "mar2026": 97,
     "jun2026": 244,
+    "sep2026": 317,
+    "jun2025": 138,
     "mar2025": 22
   },
   {
@@ -2108,23 +2419,27 @@ export const volumeIndexData = [
       76,
       68,
       56,
-      66
+      66,
+      79
     ],
-    "quarterChange": 18,
-    "annualChange": -42,
+    "quarterChange": 20,
+    "annualChange": 4,
     "quarterChangeByPeriod": {
+      "sep2026": 20,
       "jun2026": 18,
       "mar2026": -18
     },
     "annualChangeByPeriod": {
+      "sep2026": 4,
       "jun2026": -42,
       "mar2026": 96
     },
-    "jun2025": 113,
     "sep2025": 76,
     "dec2025": 68,
     "mar2026": 56,
     "jun2026": 66,
+    "sep2026": 79,
+    "jun2025": 113,
     "mar2025": 29
   },
   {
@@ -2135,23 +2450,27 @@ export const volumeIndexData = [
       37,
       151,
       104,
-      17
+      17,
+      89
     ],
-    "quarterChange": -83,
-    "annualChange": -23,
+    "quarterChange": 416,
+    "annualChange": 138,
     "quarterChangeByPeriod": {
+      "sep2026": 416,
       "jun2026": -83,
       "mar2026": -31
     },
     "annualChangeByPeriod": {
+      "sep2026": 138,
       "jun2026": -23,
       "mar2026": 641
     },
-    "jun2025": 23,
     "sep2025": 37,
     "dec2025": 151,
     "mar2026": 104,
     "jun2026": 17,
+    "sep2026": 89,
+    "jun2025": 23,
     "mar2025": 14
   },
   {
@@ -2162,23 +2481,27 @@ export const volumeIndexData = [
       191,
       121,
       36,
-      359
+      359,
+      377
     ],
-    "quarterChange": 885,
-    "annualChange": 76,
+    "quarterChange": 5,
+    "annualChange": 98,
     "quarterChangeByPeriod": {
+      "sep2026": 5,
       "jun2026": 885,
       "mar2026": -70
     },
     "annualChangeByPeriod": {
+      "sep2026": 98,
       "jun2026": 76,
       "mar2026": 52
     },
-    "jun2025": 203,
     "sep2025": 191,
     "dec2025": 121,
     "mar2026": 36,
     "jun2026": 359,
+    "sep2026": 377,
+    "jun2025": 203,
     "mar2025": 24
   },
   {
@@ -2189,23 +2512,27 @@ export const volumeIndexData = [
       156,
       325,
       261,
-      116
+      116,
+      95
     ],
-    "quarterChange": -56,
-    "annualChange": -54,
+    "quarterChange": -19,
+    "annualChange": -39,
     "quarterChangeByPeriod": {
+      "sep2026": -19,
       "jun2026": -56,
       "mar2026": -20
     },
     "annualChangeByPeriod": {
+      "sep2026": -39,
       "jun2026": -54,
       "mar2026": 208
     },
-    "jun2025": 254,
     "sep2025": 156,
     "dec2025": 325,
     "mar2026": 261,
     "jun2026": 116,
+    "sep2026": 95,
+    "jun2025": 254,
     "mar2025": 85
   },
   {
@@ -2216,23 +2543,27 @@ export const volumeIndexData = [
       89,
       122,
       237,
-      85
+      85,
+      106
     ],
-    "quarterChange": -64,
-    "annualChange": -28,
+    "quarterChange": 25,
+    "annualChange": 19,
     "quarterChangeByPeriod": {
+      "sep2026": 25,
       "jun2026": -64,
       "mar2026": 94
     },
     "annualChangeByPeriod": {
+      "sep2026": 19,
       "jun2026": -28,
       "mar2026": 284
     },
-    "jun2025": 118,
     "sep2025": 89,
     "dec2025": 122,
     "mar2026": 237,
     "jun2026": 85,
+    "sep2026": 106,
+    "jun2025": 118,
     "mar2025": 62
   },
   {
@@ -2243,24 +2574,28 @@ export const volumeIndexData = [
       83,
       143,
       88,
-      53
+      53,
+      79
     ],
-    "quarterChange": -40,
-    "annualChange": 5,
+    "quarterChange": 50,
+    "annualChange": -4,
     "quarterChangeByPeriod": {
+      "sep2026": 50,
       "jun2026": -40,
       "mar2026": -38
     },
     "annualChangeByPeriod": {
+      "sep2026": -4,
       "jun2026": 5,
       "mar2026": 161
     },
     "group": true,
-    "jun2025": 50,
     "sep2025": 83,
     "dec2025": 143,
     "mar2026": 88,
     "jun2026": 53,
+    "sep2026": 79,
+    "jun2025": 50,
     "mar2025": 34
   },
   {
@@ -2271,23 +2606,27 @@ export const volumeIndexData = [
       163,
       247,
       204,
-      105
+      105,
+      102
     ],
-    "quarterChange": -49,
-    "annualChange": 2,
+    "quarterChange": -3,
+    "annualChange": -38,
     "quarterChangeByPeriod": {
+      "sep2026": -3,
       "jun2026": -49,
       "mar2026": -17
     },
     "annualChangeByPeriod": {
+      "sep2026": -38,
       "jun2026": 2,
       "mar2026": 631
     },
-    "jun2025": 103,
     "sep2025": 163,
     "dec2025": 247,
     "mar2026": 204,
     "jun2026": 105,
+    "sep2026": 102,
+    "jun2025": 103,
     "mar2025": 28
   },
   {
@@ -2298,23 +2637,27 @@ export const volumeIndexData = [
       85,
       132,
       58,
-      50
+      50,
+      73
     ],
-    "quarterChange": -13,
-    "annualChange": -26,
+    "quarterChange": 47,
+    "annualChange": -14,
     "quarterChangeByPeriod": {
+      "sep2026": 47,
       "jun2026": -13,
       "mar2026": -56
     },
     "annualChangeByPeriod": {
+      "sep2026": -14,
       "jun2026": -26,
       "mar2026": 250
     },
-    "jun2025": 67,
     "sep2025": 85,
     "dec2025": 132,
     "mar2026": 58,
     "jun2026": 50,
+    "sep2026": 73,
+    "jun2025": 67,
     "mar2025": 16
   },
   {
@@ -2325,23 +2668,27 @@ export const volumeIndexData = [
       35,
       129,
       54,
-      25
+      25,
+      97
     ],
-    "quarterChange": -54,
-    "annualChange": 292,
+    "quarterChange": 290,
+    "annualChange": 178,
     "quarterChangeByPeriod": {
+      "sep2026": 290,
       "jun2026": -54,
       "mar2026": -58
     },
     "annualChangeByPeriod": {
+      "sep2026": 178,
       "jun2026": 292,
       "mar2026": -23
     },
-    "jun2025": 6,
     "sep2025": 35,
     "dec2025": 129,
     "mar2026": 54,
     "jun2026": 25,
+    "sep2026": 97,
+    "jun2025": 6,
     "mar2025": 70
   },
   {
@@ -2352,23 +2699,27 @@ export const volumeIndexData = [
       34,
       38,
       30,
-      26
+      26,
+      33
     ],
-    "quarterChange": -15,
-    "annualChange": 188,
+    "quarterChange": 27,
+    "annualChange": -4,
     "quarterChangeByPeriod": {
+      "sep2026": 27,
       "jun2026": -15,
       "mar2026": -20
     },
     "annualChangeByPeriod": {
+      "sep2026": -4,
       "jun2026": 188,
       "mar2026": 47
     },
-    "jun2025": 9,
     "sep2025": 34,
     "dec2025": 38,
     "mar2026": 30,
     "jun2026": 26,
+    "sep2026": 33,
+    "jun2025": 9,
     "mar2025": 21
   },
   {
@@ -2379,24 +2730,28 @@ export const volumeIndexData = [
       66,
       55,
       16,
-      25
+      25,
+      113
     ],
-    "quarterChange": 56,
-    "annualChange": -6,
+    "quarterChange": 362,
+    "annualChange": 73,
     "quarterChangeByPeriod": {
+      "sep2026": 362,
       "jun2026": 56,
       "mar2026": -71
     },
     "annualChangeByPeriod": {
+      "sep2026": 73,
       "jun2026": -6,
       "mar2026": 49
     },
     "group": true,
-    "jun2025": 26,
     "sep2025": 66,
     "dec2025": 55,
     "mar2026": 16,
     "jun2026": 25,
+    "sep2026": 113,
+    "jun2025": 26,
     "mar2025": 11
   },
   {
@@ -2407,23 +2762,27 @@ export const volumeIndexData = [
       98,
       65,
       1,
-      5
+      5,
+      181
     ],
-    "quarterChange": 433,
-    "annualChange": -41,
+    "quarterChange": 3469,
+    "annualChange": 85,
     "quarterChangeByPeriod": {
+      "sep2026": 3469,
       "jun2026": 433,
       "mar2026": -99
     },
     "annualChangeByPeriod": {
+      "sep2026": 85,
       "jun2026": -41,
       "mar2026": 100
     },
-    "jun2025": 9,
     "sep2025": 98,
     "dec2025": 65,
     "mar2026": 1,
     "jun2026": 5,
+    "sep2026": 181,
+    "jun2025": 9,
     "mar2025": 0
   },
   {
@@ -2434,23 +2793,27 @@ export const volumeIndexData = [
       52,
       104,
       0,
-      0
+      0,
+      72
     ],
-    "quarterChange": 0,
-    "annualChange": 0,
+    "quarterChange": null,
+    "annualChange": 39,
     "quarterChangeByPeriod": {
+      "sep2026": null,
       "jun2026": 0,
       "mar2026": -100
     },
     "annualChangeByPeriod": {
+      "sep2026": 39,
       "jun2026": 0,
       "mar2026": -100
     },
-    "jun2025": 0,
     "sep2025": 52,
     "dec2025": 104,
     "mar2026": 0,
     "jun2026": 0,
+    "sep2026": 72,
+    "jun2025": 0,
     "mar2025": 0
   },
   {
@@ -2461,23 +2824,27 @@ export const volumeIndexData = [
       13,
       19,
       7,
-      12
+      12,
+      68
     ],
-    "quarterChange": 79,
-    "annualChange": 353,
+    "quarterChange": 449,
+    "annualChange": 435,
     "quarterChangeByPeriod": {
+      "sep2026": 449,
       "jun2026": 79,
       "mar2026": -64
     },
     "annualChangeByPeriod": {
+      "sep2026": 435,
       "jun2026": 353,
       "mar2026": 100
     },
-    "jun2025": 3,
     "sep2025": 13,
     "dec2025": 19,
     "mar2026": 7,
     "jun2026": 12,
+    "sep2026": 68,
+    "jun2025": 3,
     "mar2025": 0
   },
   {
@@ -2488,23 +2855,27 @@ export const volumeIndexData = [
       20,
       10,
       8,
-      12
+      12,
+      71
     ],
-    "quarterChange": 60,
-    "annualChange": -3,
+    "quarterChange": 466,
+    "annualChange": 254,
     "quarterChangeByPeriod": {
+      "sep2026": 466,
       "jun2026": 60,
       "mar2026": -20
     },
     "annualChangeByPeriod": {
+      "sep2026": 254,
       "jun2026": -3,
       "mar2026": 17
     },
-    "jun2025": 13,
     "sep2025": 20,
     "dec2025": 10,
     "mar2026": 8,
     "jun2026": 12,
+    "sep2026": 71,
+    "jun2025": 13,
     "mar2025": 7
   },
   {
@@ -2515,23 +2886,27 @@ export const volumeIndexData = [
       45,
       42,
       15,
-      53
+      53,
+      57
     ],
-    "quarterChange": 250,
-    "annualChange": 28,
+    "quarterChange": 7,
+    "annualChange": 27,
     "quarterChangeByPeriod": {
+      "sep2026": 7,
       "jun2026": 250,
       "mar2026": -64
     },
     "annualChangeByPeriod": {
+      "sep2026": 27,
       "jun2026": 28,
       "mar2026": 45
     },
-    "jun2025": 41,
     "sep2025": 45,
     "dec2025": 42,
     "mar2026": 15,
     "jun2026": 53,
+    "sep2026": 57,
+    "jun2025": 41,
     "mar2025": 10
   },
   {
@@ -2542,23 +2917,27 @@ export const volumeIndexData = [
       557,
       282,
       19,
-      135
+      135,
+      684
     ],
-    "quarterChange": 595,
-    "annualChange": -27,
+    "quarterChange": 408,
+    "annualChange": 23,
     "quarterChangeByPeriod": {
+      "sep2026": 408,
       "jun2026": 595,
       "mar2026": -93
     },
     "annualChangeByPeriod": {
+      "sep2026": 23,
       "jun2026": -27,
       "mar2026": -89
     },
-    "jun2025": 186,
     "sep2025": 557,
     "dec2025": 282,
     "mar2026": 19,
     "jun2026": 135,
+    "sep2026": 684,
+    "jun2025": 186,
     "mar2025": 180
   },
   {
@@ -2569,23 +2948,27 @@ export const volumeIndexData = [
       53,
       84,
       85,
-      46
+      46,
+      34
     ],
-    "quarterChange": -46,
-    "annualChange": -30,
+    "quarterChange": -26,
+    "annualChange": -35,
     "quarterChangeByPeriod": {
+      "sep2026": -26,
       "jun2026": -46,
       "mar2026": 2
     },
     "annualChangeByPeriod": {
+      "sep2026": -35,
       "jun2026": -30,
       "mar2026": 305
     },
-    "jun2025": 65,
     "sep2025": 53,
     "dec2025": 84,
     "mar2026": 85,
     "jun2026": 46,
+    "sep2026": 34,
+    "jun2025": 65,
     "mar2025": 21
   },
   {
@@ -2596,23 +2979,27 @@ export const volumeIndexData = [
       88,
       79,
       0,
-      16
+      16,
+      173
     ],
-    "quarterChange": 100,
-    "annualChange": -12,
+    "quarterChange": 1011,
+    "annualChange": 96,
     "quarterChangeByPeriod": {
+      "sep2026": 1011,
       "jun2026": 100,
       "mar2026": -100
     },
     "annualChangeByPeriod": {
+      "sep2026": 96,
       "jun2026": -12,
       "mar2026": -100
     },
-    "jun2025": 18,
     "sep2025": 88,
     "dec2025": 79,
     "mar2026": 0,
     "jun2026": 16,
+    "sep2026": 173,
+    "jun2025": 18,
     "mar2025": 0
   },
   {
@@ -2623,23 +3010,27 @@ export const volumeIndexData = [
       97,
       102,
       12,
-      9
+      9,
+      179
     ],
-    "quarterChange": -24,
-    "annualChange": -28,
+    "quarterChange": 1799,
+    "annualChange": 84,
     "quarterChangeByPeriod": {
+      "sep2026": 1799,
       "jun2026": -24,
       "mar2026": -88
     },
     "annualChangeByPeriod": {
+      "sep2026": 84,
       "jun2026": -28,
       "mar2026": 100
     },
-    "jun2025": 13,
     "sep2025": 97,
     "dec2025": 102,
     "mar2026": 12,
     "jun2026": 9,
+    "sep2026": 179,
+    "jun2025": 13,
     "mar2025": 0
   },
   {
@@ -2650,23 +3041,27 @@ export const volumeIndexData = [
       95,
       117,
       74,
-      86
+      86,
+      146
     ],
-    "quarterChange": 17,
-    "annualChange": 21,
+    "quarterChange": 69,
+    "annualChange": 54,
     "quarterChangeByPeriod": {
+      "sep2026": 69,
       "jun2026": 17,
       "mar2026": -37
     },
     "annualChangeByPeriod": {
+      "sep2026": 54,
       "jun2026": 21,
       "mar2026": 181
     },
-    "jun2025": 72,
     "sep2025": 95,
     "dec2025": 117,
     "mar2026": 74,
     "jun2026": 86,
+    "sep2026": 146,
+    "jun2025": 72,
     "mar2025": 26
   }
 ]
@@ -2680,24 +3075,28 @@ export const priceIndexData = [
       143,
       123,
       132,
-      140
+      140,
+      141
     ],
-    "quarterChange": 6,
-    "annualChange": 13,
+    "quarterChange": 0,
+    "annualChange": -1,
     "quarterChangeByPeriod": {
+      "sep2026": 0,
       "jun2026": 6,
       "mar2026": 7
     },
     "annualChangeByPeriod": {
+      "sep2026": -1,
       "jun2026": 13,
       "mar2026": -14
     },
     "group": true,
-    "jun2025": 124,
     "sep2025": 143,
     "dec2025": 123,
     "mar2026": 132,
     "jun2026": 140,
+    "sep2026": 141,
+    "jun2025": 124,
     "mar2025": 154
   },
   {
@@ -2708,23 +3107,27 @@ export const priceIndexData = [
       115,
       114,
       134,
-      123
+      123,
+      127
     ],
-    "quarterChange": -8,
-    "annualChange": 16,
+    "quarterChange": 3,
+    "annualChange": 11,
     "quarterChangeByPeriod": {
+      "sep2026": 3,
       "jun2026": -8,
       "mar2026": 18
     },
     "annualChangeByPeriod": {
+      "sep2026": 11,
       "jun2026": 16,
       "mar2026": 40
     },
-    "jun2025": 106,
     "sep2025": 115,
     "dec2025": 114,
     "mar2026": 134,
     "jun2026": 123,
+    "sep2026": 127,
+    "jun2025": 106,
     "mar2025": 96
   },
   {
@@ -2735,23 +3138,27 @@ export const priceIndexData = [
       105,
       126,
       159,
-      121
+      121,
+      138
     ],
-    "quarterChange": -24,
-    "annualChange": 7,
+    "quarterChange": 14,
+    "annualChange": 32,
     "quarterChangeByPeriod": {
+      "sep2026": 14,
       "jun2026": -24,
       "mar2026": 27
     },
     "annualChangeByPeriod": {
+      "sep2026": 32,
       "jun2026": 7,
       "mar2026": 76
     },
-    "jun2025": 113,
     "sep2025": 105,
     "dec2025": 126,
     "mar2026": 159,
     "jun2026": 121,
+    "sep2026": 138,
+    "jun2025": 113,
     "mar2025": 91
   },
   {
@@ -2762,23 +3169,27 @@ export const priceIndexData = [
       168,
       110,
       121,
+      126,
       126
     ],
-    "quarterChange": 4,
-    "annualChange": 8,
+    "quarterChange": 0,
+    "annualChange": -25,
     "quarterChangeByPeriod": {
+      "sep2026": 0,
       "jun2026": 4,
       "mar2026": 10
     },
     "annualChangeByPeriod": {
+      "sep2026": -25,
       "jun2026": 8,
       "mar2026": -54
     },
-    "jun2025": 117,
     "sep2025": 168,
     "dec2025": 110,
     "mar2026": 121,
     "jun2026": 126,
+    "sep2026": 126,
+    "jun2025": 117,
     "mar2025": 261
   },
   {
@@ -2789,23 +3200,27 @@ export const priceIndexData = [
       217,
       170,
       185,
-      241
+      241,
+      226
     ],
-    "quarterChange": 30,
-    "annualChange": 20,
+    "quarterChange": -6,
+    "annualChange": 5,
     "quarterChangeByPeriod": {
+      "sep2026": -6,
       "jun2026": 30,
       "mar2026": 9
     },
     "annualChangeByPeriod": {
+      "sep2026": 5,
       "jun2026": 20,
       "mar2026": -22
     },
-    "jun2025": 201,
     "sep2025": 217,
     "dec2025": 170,
     "mar2026": 185,
     "jun2026": 241,
+    "sep2026": 226,
+    "jun2025": 201,
     "mar2025": 235
   },
   {
@@ -2816,23 +3231,27 @@ export const priceIndexData = [
       158,
       123,
       128,
-      145
+      145,
+      140
     ],
-    "quarterChange": 14,
-    "annualChange": -1,
+    "quarterChange": -4,
+    "annualChange": -12,
     "quarterChangeByPeriod": {
+      "sep2026": -4,
       "jun2026": 14,
       "mar2026": 4
     },
     "annualChangeByPeriod": {
+      "sep2026": -12,
       "jun2026": -1,
       "mar2026": -28
     },
-    "jun2025": 146,
     "sep2025": 158,
     "dec2025": 123,
     "mar2026": 128,
     "jun2026": 145,
+    "sep2026": 140,
+    "jun2025": 146,
     "mar2025": 178
   },
   {
@@ -2843,23 +3262,27 @@ export const priceIndexData = [
       117,
       79,
       58,
-      78
+      78,
+      101
     ],
-    "quarterChange": 36,
-    "annualChange": 13,
+    "quarterChange": 28,
+    "annualChange": -14,
     "quarterChangeByPeriod": {
+      "sep2026": 28,
       "jun2026": 36,
       "mar2026": -27
     },
     "annualChangeByPeriod": {
+      "sep2026": -14,
       "jun2026": 13,
       "mar2026": -50
     },
-    "jun2025": 70,
     "sep2025": 117,
     "dec2025": 79,
     "mar2026": 58,
     "jun2026": 78,
+    "sep2026": 101,
+    "jun2025": 70,
     "mar2025": 115
   },
   {
@@ -2870,23 +3293,27 @@ export const priceIndexData = [
       209,
       180,
       149,
-      240
+      240,
+      177
     ],
-    "quarterChange": 61,
-    "annualChange": 75,
+    "quarterChange": -26,
+    "annualChange": -15,
     "quarterChangeByPeriod": {
+      "sep2026": -26,
       "jun2026": 61,
       "mar2026": -17
     },
     "annualChangeByPeriod": {
+      "sep2026": -15,
       "jun2026": 75,
       "mar2026": -46
     },
-    "jun2025": 137,
     "sep2025": 209,
     "dec2025": 180,
     "mar2026": 149,
     "jun2026": 240,
+    "sep2026": 177,
+    "jun2025": 137,
     "mar2025": 278
   },
   {
@@ -2897,24 +3324,28 @@ export const priceIndexData = [
       147,
       154,
       179,
-      198
+      198,
+      167
     ],
-    "quarterChange": 11,
-    "annualChange": 23,
+    "quarterChange": -16,
+    "annualChange": 14,
     "quarterChangeByPeriod": {
+      "sep2026": -16,
       "jun2026": 11,
       "mar2026": 16
     },
     "annualChangeByPeriod": {
+      "sep2026": 14,
       "jun2026": 23,
       "mar2026": 36
     },
     "group": true,
-    "jun2025": 162,
     "sep2025": 147,
     "dec2025": 154,
     "mar2026": 179,
     "jun2026": 198,
+    "sep2026": 167,
+    "jun2025": 162,
     "mar2025": 131
   },
   {
@@ -2925,23 +3356,27 @@ export const priceIndexData = [
       142,
       101,
       63,
-      207
+      207,
+      111
     ],
-    "quarterChange": 226,
-    "annualChange": 43,
+    "quarterChange": -46,
+    "annualChange": -22,
     "quarterChangeByPeriod": {
+      "sep2026": -46,
       "jun2026": 226,
       "mar2026": -37
     },
     "annualChangeByPeriod": {
+      "sep2026": -22,
       "jun2026": 43,
       "mar2026": -47
     },
-    "jun2025": 145,
     "sep2025": 142,
     "dec2025": 101,
     "mar2026": 63,
     "jun2026": 207,
+    "sep2026": 111,
+    "jun2025": 145,
     "mar2025": 119
   },
   {
@@ -2952,23 +3387,27 @@ export const priceIndexData = [
       136,
       149,
       100,
-      137
+      137,
+      139
     ],
-    "quarterChange": 37,
-    "annualChange": 5,
+    "quarterChange": 2,
+    "annualChange": 2,
     "quarterChangeByPeriod": {
+      "sep2026": 2,
       "jun2026": 37,
       "mar2026": -33
     },
     "annualChangeByPeriod": {
+      "sep2026": 2,
       "jun2026": 5,
       "mar2026": -31
     },
-    "jun2025": 130,
     "sep2025": 136,
     "dec2025": 149,
     "mar2026": 100,
     "jun2026": 137,
+    "sep2026": 139,
+    "jun2025": 130,
     "mar2025": 144
   },
   {
@@ -2979,23 +3418,27 @@ export const priceIndexData = [
       137,
       177,
       313,
-      238
+      238,
+      185
     ],
-    "quarterChange": -24,
-    "annualChange": 46,
+    "quarterChange": -22,
+    "annualChange": 35,
     "quarterChangeByPeriod": {
+      "sep2026": -22,
       "jun2026": -24,
       "mar2026": 77
     },
     "annualChangeByPeriod": {
+      "sep2026": 35,
       "jun2026": 46,
       "mar2026": 114
     },
-    "jun2025": 163,
     "sep2025": 137,
     "dec2025": 177,
     "mar2026": 313,
     "jun2026": 238,
+    "sep2026": 185,
+    "jun2025": 163,
     "mar2025": 146
   },
   {
@@ -3006,23 +3449,27 @@ export const priceIndexData = [
       171,
       176,
       152,
-      172
+      172,
+      212
     ],
-    "quarterChange": 13,
-    "annualChange": -12,
+    "quarterChange": 23,
+    "annualChange": 24,
     "quarterChangeByPeriod": {
+      "sep2026": 23,
       "jun2026": 13,
       "mar2026": -14
     },
     "annualChangeByPeriod": {
+      "sep2026": 24,
       "jun2026": -12,
       "mar2026": 32
     },
-    "jun2025": 195,
     "sep2025": 171,
     "dec2025": 176,
     "mar2026": 152,
     "jun2026": 172,
+    "sep2026": 212,
+    "jun2025": 195,
     "mar2025": 115
   },
   {
@@ -3033,24 +3480,28 @@ export const priceIndexData = [
       132,
       141,
       149,
-      120
+      120,
+      127
     ],
-    "quarterChange": -19,
-    "annualChange": -18,
+    "quarterChange": 6,
+    "annualChange": -3,
     "quarterChangeByPeriod": {
+      "sep2026": 6,
       "jun2026": -19,
       "mar2026": 5
     },
     "annualChangeByPeriod": {
+      "sep2026": -3,
       "jun2026": -18,
       "mar2026": 6
     },
     "group": true,
-    "jun2025": 148,
     "sep2025": 132,
     "dec2025": 141,
     "mar2026": 149,
     "jun2026": 120,
+    "sep2026": 127,
+    "jun2025": 148,
     "mar2025": 141
   },
   {
@@ -3061,23 +3512,27 @@ export const priceIndexData = [
       81,
       152,
       217,
-      171
+      171,
+      130
     ],
-    "quarterChange": -21,
-    "annualChange": 58,
+    "quarterChange": -24,
+    "annualChange": 61,
     "quarterChangeByPeriod": {
+      "sep2026": -24,
       "jun2026": -21,
       "mar2026": 43
     },
     "annualChangeByPeriod": {
+      "sep2026": 61,
       "jun2026": 58,
       "mar2026": 100
     },
-    "jun2025": 108,
     "sep2025": 81,
     "dec2025": 152,
     "mar2026": 217,
     "jun2026": 171,
+    "sep2026": 130,
+    "jun2025": 108,
     "mar2025": 0
   },
   {
@@ -3088,23 +3543,27 @@ export const priceIndexData = [
       161,
       194,
       0,
-      0
+      0,
+      139
     ],
-    "quarterChange": 0,
-    "annualChange": 0,
+    "quarterChange": null,
+    "annualChange": -14,
     "quarterChangeByPeriod": {
+      "sep2026": null,
       "jun2026": 0,
       "mar2026": -100
     },
     "annualChangeByPeriod": {
+      "sep2026": -14,
       "jun2026": 0,
       "mar2026": -100
     },
-    "jun2025": 0,
     "sep2025": 161,
     "dec2025": 194,
     "mar2026": 0,
     "jun2026": 0,
+    "sep2026": 139,
+    "jun2025": 0,
     "mar2025": 0
   },
   {
@@ -3115,23 +3574,27 @@ export const priceIndexData = [
       293,
       191,
       435,
-      199
+      199,
+      171
     ],
-    "quarterChange": -54,
-    "annualChange": -32,
+    "quarterChange": -14,
+    "annualChange": -42,
     "quarterChangeByPeriod": {
+      "sep2026": -14,
       "jun2026": -54,
       "mar2026": 128
     },
     "annualChangeByPeriod": {
+      "sep2026": -42,
       "jun2026": -32,
       "mar2026": 100
     },
-    "jun2025": 294,
     "sep2025": 293,
     "dec2025": 191,
     "mar2026": 435,
     "jun2026": 199,
+    "sep2026": 171,
+    "jun2025": 294,
     "mar2025": 0
   },
   {
@@ -3142,23 +3605,27 @@ export const priceIndexData = [
       160,
       182,
       515,
-      318
+      318,
+      191
     ],
-    "quarterChange": -38,
-    "annualChange": 11,
+    "quarterChange": -40,
+    "annualChange": 19,
     "quarterChangeByPeriod": {
+      "sep2026": -40,
       "jun2026": -38,
       "mar2026": 183
     },
     "annualChangeByPeriod": {
+      "sep2026": 19,
       "jun2026": 11,
       "mar2026": -35
     },
-    "jun2025": 285,
     "sep2025": 160,
     "dec2025": 182,
     "mar2026": 515,
     "jun2026": 318,
+    "sep2026": 191,
+    "jun2025": 285,
     "mar2025": 795
   },
   {
@@ -3169,23 +3636,27 @@ export const priceIndexData = [
       144,
       228,
       208,
-      183
+      183,
+      203
     ],
-    "quarterChange": -12,
-    "annualChange": 16,
+    "quarterChange": 11,
+    "annualChange": 41,
     "quarterChangeByPeriod": {
+      "sep2026": 11,
       "jun2026": -12,
       "mar2026": -9
     },
     "annualChangeByPeriod": {
+      "sep2026": 41,
       "jun2026": 16,
       "mar2026": -51
     },
-    "jun2025": 157,
     "sep2025": 144,
     "dec2025": 228,
     "mar2026": 208,
     "jun2026": 183,
+    "sep2026": 203,
+    "jun2025": 157,
     "mar2025": 425
   },
   {
@@ -3196,23 +3667,27 @@ export const priceIndexData = [
       143,
       157,
       82,
-      156
+      156,
+      104
     ],
-    "quarterChange": 90,
-    "annualChange": 94,
+    "quarterChange": -34,
+    "annualChange": -27,
     "quarterChangeByPeriod": {
+      "sep2026": -34,
       "jun2026": 90,
       "mar2026": -48
     },
     "annualChangeByPeriod": {
+      "sep2026": -27,
       "jun2026": 94,
       "mar2026": -77
     },
-    "jun2025": 81,
     "sep2025": 143,
     "dec2025": 157,
     "mar2026": 82,
     "jun2026": 156,
+    "sep2026": 104,
+    "jun2025": 81,
     "mar2025": 356
   },
   {
@@ -3223,23 +3698,27 @@ export const priceIndexData = [
       102,
       105,
       73,
-      138
+      138,
+      129
     ],
-    "quarterChange": 89,
-    "annualChange": 64,
+    "quarterChange": -6,
+    "annualChange": 27,
     "quarterChangeByPeriod": {
+      "sep2026": -6,
       "jun2026": 89,
       "mar2026": -30
     },
     "annualChangeByPeriod": {
+      "sep2026": 27,
       "jun2026": 64,
       "mar2026": -71
     },
-    "jun2025": 84,
     "sep2025": 102,
     "dec2025": 105,
     "mar2026": 73,
     "jun2026": 138,
+    "sep2026": 129,
+    "jun2025": 84,
     "mar2025": 255
   },
   {
@@ -3250,23 +3729,27 @@ export const priceIndexData = [
       80,
       78,
       0,
-      43
+      43,
+      76
     ],
-    "quarterChange": 100,
-    "annualChange": -57,
+    "quarterChange": 75,
+    "annualChange": -6,
     "quarterChangeByPeriod": {
+      "sep2026": 75,
       "jun2026": 100,
       "mar2026": -100
     },
     "annualChangeByPeriod": {
+      "sep2026": -6,
       "jun2026": -57,
       "mar2026": -100
     },
-    "jun2025": 100,
     "sep2025": 80,
     "dec2025": 78,
     "mar2026": 0,
     "jun2026": 43,
+    "sep2026": 76,
+    "jun2025": 100,
     "mar2025": 0
   },
   {
@@ -3277,23 +3760,27 @@ export const priceIndexData = [
       144,
       124,
       187,
-      100
+      100,
+      116
     ],
-    "quarterChange": -47,
-    "annualChange": -65,
+    "quarterChange": 16,
+    "annualChange": -19,
     "quarterChangeByPeriod": {
+      "sep2026": 16,
       "jun2026": -47,
       "mar2026": 51
     },
     "annualChangeByPeriod": {
+      "sep2026": -19,
       "jun2026": -65,
       "mar2026": 100
     },
-    "jun2025": 289,
     "sep2025": 144,
     "dec2025": 124,
     "mar2026": 187,
     "jun2026": 100,
+    "sep2026": 116,
+    "jun2025": 289,
     "mar2025": 0
   },
   {
@@ -3304,23 +3791,27 @@ export const priceIndexData = [
       146,
       149,
       188,
-      174
+      174,
+      156
     ],
-    "quarterChange": -7,
-    "annualChange": 9,
+    "quarterChange": -11,
+    "annualChange": 7,
     "quarterChangeByPeriod": {
+      "sep2026": -11,
       "jun2026": -7,
       "mar2026": 27
     },
     "annualChangeByPeriod": {
+      "sep2026": 7,
       "jun2026": 9,
       "mar2026": -9
     },
-    "jun2025": 160,
     "sep2025": 146,
     "dec2025": 149,
     "mar2026": 188,
     "jun2026": 174,
+    "sep2026": 156,
+    "jun2025": 160,
     "mar2025": 207
   }
 ]
@@ -3334,24 +3825,28 @@ export const sellersData = [
       63,
       94,
       82,
-      56
+      56,
+      76
     ],
-    "quarterChange": -32,
-    "annualChange": -17,
+    "quarterChange": 36,
+    "annualChange": 20,
     "quarterChangeByPeriod": {
+      "sep2026": 36,
       "jun2026": -32,
       "mar2026": -13
     },
     "annualChangeByPeriod": {
+      "sep2026": 20,
       "jun2026": -17,
       "mar2026": 129
     },
     "group": true,
-    "jun2025": 67,
     "sep2025": 63,
     "dec2025": 94,
     "mar2026": 82,
     "jun2026": 56,
+    "sep2026": 76,
+    "jun2025": 67,
     "mar2025": 36
   },
   {
@@ -3362,23 +3857,27 @@ export const sellersData = [
       6,
       9,
       5,
-      5
+      5,
+      10
     ],
-    "quarterChange": 0,
-    "annualChange": -9,
+    "quarterChange": 100,
+    "annualChange": 73,
     "quarterChangeByPeriod": {
+      "sep2026": 100,
       "jun2026": 0,
       "mar2026": -46
     },
     "annualChangeByPeriod": {
+      "sep2026": 73,
       "jun2026": -9,
       "mar2026": 0
     },
-    "jun2025": 5,
     "sep2025": 6,
     "dec2025": 9,
     "mar2026": 5,
     "jun2026": 5,
+    "sep2026": 10,
+    "jun2025": 5,
     "mar2025": 5
   },
   {
@@ -3389,23 +3888,27 @@ export const sellersData = [
       10,
       7,
       6,
-      11
+      11,
+      15
     ],
-    "quarterChange": 73,
-    "annualChange": 5,
+    "quarterChange": 38,
+    "annualChange": 45,
     "quarterChangeByPeriod": {
+      "sep2026": 38,
       "jun2026": 73,
       "mar2026": -16
     },
     "annualChangeByPeriod": {
+      "sep2026": 45,
       "jun2026": 5,
       "mar2026": 6
     },
-    "jun2025": 10,
     "sep2025": 10,
     "dec2025": 7,
     "mar2026": 6,
     "jun2026": 11,
+    "sep2026": 15,
+    "jun2025": 10,
     "mar2025": 6
   },
   {
@@ -3416,23 +3919,27 @@ export const sellersData = [
       10,
       13,
       10,
-      8
+      8,
+      9
     ],
-    "quarterChange": -16,
-    "annualChange": -40,
+    "quarterChange": 6,
+    "annualChange": -11,
     "quarterChangeByPeriod": {
+      "sep2026": 6,
       "jun2026": -16,
       "mar2026": -24
     },
     "annualChangeByPeriod": {
+      "sep2026": -11,
       "jun2026": -40,
       "mar2026": 93
     },
-    "jun2025": 14,
     "sep2025": 10,
     "dec2025": 13,
     "mar2026": 10,
     "jun2026": 8,
+    "sep2026": 9,
+    "jun2025": 14,
     "mar2025": 5
   },
   {
@@ -3443,23 +3950,27 @@ export const sellersData = [
       6,
       17,
       15,
-      3
+      3,
+      13
     ],
-    "quarterChange": -80,
-    "annualChange": -42,
+    "quarterChange": 317,
+    "annualChange": 95,
     "quarterChangeByPeriod": {
+      "sep2026": 317,
       "jun2026": -80,
       "mar2026": -9
     },
     "annualChangeByPeriod": {
+      "sep2026": 95,
       "jun2026": -42,
       "mar2026": 221
     },
-    "jun2025": 5,
     "sep2025": 6,
     "dec2025": 17,
     "mar2026": 15,
     "jun2026": 3,
+    "sep2026": 13,
+    "jun2025": 5,
     "mar2025": 5
   },
   {
@@ -3470,23 +3981,27 @@ export const sellersData = [
       7,
       6,
       3,
-      9
+      9,
+      10
     ],
-    "quarterChange": 200,
-    "annualChange": 13,
+    "quarterChange": 14,
+    "annualChange": 30,
     "quarterChangeByPeriod": {
+      "sep2026": 14,
       "jun2026": 200,
       "mar2026": -51
     },
     "annualChangeByPeriod": {
+      "sep2026": 30,
       "jun2026": 13,
       "mar2026": 143
     },
-    "jun2025": 8,
     "sep2025": 7,
     "dec2025": 6,
     "mar2026": 3,
     "jun2026": 9,
+    "sep2026": 10,
+    "jun2025": 8,
     "mar2025": 1
   },
   {
@@ -3497,23 +4012,27 @@ export const sellersData = [
       15,
       29,
       25,
-      11
+      11,
+      9
     ],
-    "quarterChange": -57,
-    "annualChange": -30,
+    "quarterChange": -15,
+    "annualChange": -38,
     "quarterChangeByPeriod": {
+      "sep2026": -15,
       "jun2026": -57,
       "mar2026": -12
     },
     "annualChangeByPeriod": {
+      "sep2026": -38,
       "jun2026": -30,
       "mar2026": 268
     },
-    "jun2025": 16,
     "sep2025": 15,
     "dec2025": 29,
     "mar2026": 25,
     "jun2026": 11,
+    "sep2026": 9,
+    "jun2025": 16,
     "mar2025": 7
   },
   {
@@ -3524,23 +4043,27 @@ export const sellersData = [
       9,
       14,
       18,
-      10
+      10,
+      11
     ],
-    "quarterChange": -46,
-    "annualChange": 0,
+    "quarterChange": 17,
+    "annualChange": 29,
     "quarterChangeByPeriod": {
+      "sep2026": 17,
       "jun2026": -46,
       "mar2026": 30
     },
     "annualChangeByPeriod": {
+      "sep2026": 29,
       "jun2026": 0,
       "mar2026": 143
     },
-    "jun2025": 10,
     "sep2025": 9,
     "dec2025": 14,
     "mar2026": 18,
     "jun2026": 10,
+    "sep2026": 11,
+    "jun2025": 10,
     "mar2025": 7
   },
   {
@@ -3551,24 +4074,28 @@ export const sellersData = [
       48,
       83,
       64,
-      54
+      54,
+      38
     ],
-    "quarterChange": -15,
-    "annualChange": 41,
+    "quarterChange": -31,
+    "annualChange": -22,
     "quarterChangeByPeriod": {
+      "sep2026": -31,
       "jun2026": -15,
       "mar2026": -23
     },
     "annualChangeByPeriod": {
+      "sep2026": -22,
       "jun2026": 41,
       "mar2026": 174
     },
     "group": true,
-    "jun2025": 38,
     "sep2025": 48,
     "dec2025": 83,
     "mar2026": 64,
     "jun2026": 54,
+    "sep2026": 38,
+    "jun2025": 38,
     "mar2025": 23
   },
   {
@@ -3579,23 +4106,27 @@ export const sellersData = [
       21,
       35,
       32,
-      17
+      17,
+      12
     ],
-    "quarterChange": -48,
-    "annualChange": 3,
+    "quarterChange": -31,
+    "annualChange": -45,
     "quarterChangeByPeriod": {
+      "sep2026": -31,
       "jun2026": -48,
       "mar2026": -7
     },
     "annualChangeByPeriod": {
+      "sep2026": -45,
       "jun2026": 3,
       "mar2026": 500
     },
-    "jun2025": 16,
     "sep2025": 21,
     "dec2025": 35,
     "mar2026": 32,
     "jun2026": 17,
+    "sep2026": 12,
+    "jun2025": 16,
     "mar2025": 5
   },
   {
@@ -3606,23 +4137,27 @@ export const sellersData = [
       21,
       37,
       22,
-      20
+      20,
+      19
     ],
-    "quarterChange": -10,
-    "annualChange": 0,
+    "quarterChange": -5,
+    "annualChange": -10,
     "quarterChangeByPeriod": {
+      "sep2026": -5,
       "jun2026": -10,
       "mar2026": -41
     },
     "annualChangeByPeriod": {
+      "sep2026": -10,
       "jun2026": 0,
       "mar2026": 167
     },
-    "jun2025": 20,
     "sep2025": 21,
     "dec2025": 37,
     "mar2026": 22,
     "jun2026": 20,
+    "sep2026": 19,
+    "jun2025": 20,
     "mar2025": 8
   },
   {
@@ -3633,23 +4168,27 @@ export const sellersData = [
       1,
       3,
       2,
-      1
+      1,
+      2
     ],
-    "quarterChange": -56,
-    "annualChange": 300,
+    "quarterChange": 125,
+    "annualChange": 20,
     "quarterChangeByPeriod": {
+      "sep2026": 125,
       "jun2026": -56,
       "mar2026": -50
     },
     "annualChangeByPeriod": {
+      "sep2026": 20,
       "jun2026": 300,
       "mar2026": -31
     },
-    "jun2025": 0,
     "sep2025": 1,
     "dec2025": 3,
     "mar2026": 2,
     "jun2026": 1,
+    "sep2026": 2,
+    "jun2025": 0,
     "mar2025": 2
   },
   {
@@ -3660,23 +4199,27 @@ export const sellersData = [
       5,
       8,
       8,
-      17
+      17,
+      6
     ],
-    "quarterChange": 110,
-    "annualChange": 636,
+    "quarterChange": -66,
+    "annualChange": 14,
     "quarterChangeByPeriod": {
+      "sep2026": -66,
       "jun2026": 110,
       "mar2026": -2
     },
     "annualChangeByPeriod": {
+      "sep2026": 14,
       "jun2026": 636,
       "mar2026": 9
     },
-    "jun2025": 2,
     "sep2025": 5,
     "dec2025": 8,
     "mar2026": 8,
     "jun2026": 17,
+    "sep2026": 6,
+    "jun2025": 2,
     "mar2025": 8
   },
   {
@@ -3687,24 +4230,28 @@ export const sellersData = [
       77,
       95,
       38,
-      45
+      45,
+      118
     ],
-    "quarterChange": 17,
-    "annualChange": 16,
+    "quarterChange": 164,
+    "annualChange": 53,
     "quarterChangeByPeriod": {
+      "sep2026": 164,
       "jun2026": 17,
       "mar2026": -60
     },
     "annualChangeByPeriod": {
+      "sep2026": 53,
       "jun2026": 16,
       "mar2026": 35
     },
     "group": true,
-    "jun2025": 38,
     "sep2025": 77,
     "dec2025": 95,
     "mar2026": 38,
     "jun2026": 45,
+    "sep2026": 118,
+    "jun2025": 38,
     "mar2025": 28
   },
   {
@@ -3715,23 +4262,27 @@ export const sellersData = [
       7,
       5,
       0,
-      1
+      1,
+      18
     ],
-    "quarterChange": 700,
-    "annualChange": -20,
+    "quarterChange": 1263,
+    "annualChange": 156,
     "quarterChangeByPeriod": {
+      "sep2026": 1263,
       "jun2026": 700,
       "mar2026": -97
     },
     "annualChangeByPeriod": {
+      "sep2026": 156,
       "jun2026": -20,
       "mar2026": -100
     },
-    "jun2025": 2,
     "sep2025": 7,
     "dec2025": 5,
     "mar2026": 0,
     "jun2026": 1,
+    "sep2026": 18,
+    "jun2025": 2,
     "mar2025": 0
   },
   {
@@ -3742,23 +4293,27 @@ export const sellersData = [
       2,
       3,
       0,
-      0
+      0,
+      4
     ],
-    "quarterChange": 0,
-    "annualChange": 0,
+    "quarterChange": null,
+    "annualChange": 110,
     "quarterChangeByPeriod": {
+      "sep2026": null,
       "jun2026": 0,
       "mar2026": -100
     },
     "annualChangeByPeriod": {
+      "sep2026": 110,
       "jun2026": 0,
       "mar2026": -100
     },
-    "jun2025": 0,
     "sep2025": 2,
     "dec2025": 3,
     "mar2026": 0,
     "jun2026": 0,
+    "sep2026": 4,
+    "jun2025": 0,
     "mar2025": 0
   },
   {
@@ -3769,23 +4324,27 @@ export const sellersData = [
       1,
       3,
       0,
-      1
+      1,
+      7
     ],
-    "quarterChange": 250,
-    "annualChange": 250,
+    "quarterChange": 471,
+    "annualChange": 418,
     "quarterChangeByPeriod": {
+      "sep2026": 471,
       "jun2026": 250,
       "mar2026": -87
     },
     "annualChangeByPeriod": {
+      "sep2026": 418,
       "jun2026": 250,
       "mar2026": -100
     },
-    "jun2025": 0,
     "sep2025": 1,
     "dec2025": 3,
     "mar2026": 0,
     "jun2026": 1,
+    "sep2026": 7,
+    "jun2025": 0,
     "mar2025": 0
   },
   {
@@ -3796,23 +4355,27 @@ export const sellersData = [
       9,
       6,
       4,
-      7
+      7,
+      23
     ],
-    "quarterChange": 95,
-    "annualChange": 78,
+    "quarterChange": 241,
+    "annualChange": 163,
     "quarterChangeByPeriod": {
+      "sep2026": 241,
       "jun2026": 95,
       "mar2026": -42
     },
     "annualChangeByPeriod": {
+      "sep2026": 163,
       "jun2026": 78,
       "mar2026": 91
     },
-    "jun2025": 4,
     "sep2025": 9,
     "dec2025": 6,
     "mar2026": 4,
     "jun2026": 7,
+    "sep2026": 23,
+    "jun2025": 4,
     "mar2025": 2
   },
   {
@@ -3823,23 +4386,27 @@ export const sellersData = [
       12,
       14,
       4,
-      11
+      11,
+      16
     ],
-    "quarterChange": 191,
-    "annualChange": 14,
+    "quarterChange": 39,
+    "annualChange": 32,
     "quarterChangeByPeriod": {
+      "sep2026": 39,
       "jun2026": 191,
       "mar2026": -73
     },
     "annualChangeByPeriod": {
+      "sep2026": 32,
       "jun2026": 14,
       "mar2026": -56
     },
-    "jun2025": 10,
     "sep2025": 12,
     "dec2025": 14,
     "mar2026": 4,
     "jun2026": 11,
+    "sep2026": 16,
+    "jun2025": 10,
     "mar2025": 9
   },
   {
@@ -3850,23 +4417,27 @@ export const sellersData = [
       9,
       6,
       1,
-      3
+      3,
+      10
     ],
-    "quarterChange": 400,
-    "annualChange": 5,
+    "quarterChange": 205,
+    "annualChange": 15,
     "quarterChangeByPeriod": {
+      "sep2026": 205,
       "jun2026": 400,
       "mar2026": -89
     },
     "annualChangeByPeriod": {
+      "sep2026": 15,
       "jun2026": 5,
       "mar2026": -93
     },
-    "jun2025": 3,
     "sep2025": 9,
     "dec2025": 6,
     "mar2026": 1,
     "jun2026": 3,
+    "sep2026": 10,
+    "jun2025": 3,
     "mar2025": 9
   },
   {
@@ -3877,23 +4448,27 @@ export const sellersData = [
       15,
       27,
       25,
-      15
+      15,
+      14
     ],
-    "quarterChange": -38,
-    "annualChange": -1,
+    "quarterChange": -11,
+    "annualChange": -9,
     "quarterChangeByPeriod": {
+      "sep2026": -11,
       "jun2026": -38,
       "mar2026": -10
     },
     "annualChangeByPeriod": {
+      "sep2026": -9,
       "jun2026": -1,
       "mar2026": 179
     },
-    "jun2025": 16,
     "sep2025": 15,
     "dec2025": 27,
     "mar2026": 25,
     "jun2026": 15,
+    "sep2026": 14,
+    "jun2025": 16,
     "mar2025": 9
   },
   {
@@ -3904,23 +4479,27 @@ export const sellersData = [
       6,
       4,
       0,
-      1
+      1,
+      8
     ],
-    "quarterChange": 100,
-    "annualChange": 33,
+    "quarterChange": 525,
+    "annualChange": 51,
     "quarterChangeByPeriod": {
+      "sep2026": 525,
       "jun2026": 100,
       "mar2026": -100
     },
     "annualChangeByPeriod": {
+      "sep2026": 51,
       "jun2026": 33,
       "mar2026": -100
     },
-    "jun2025": 1,
     "sep2025": 6,
     "dec2025": 4,
     "mar2026": 0,
     "jun2026": 1,
+    "sep2026": 8,
+    "jun2025": 1,
     "mar2025": 0
   },
   {
@@ -3931,23 +4510,27 @@ export const sellersData = [
       17,
       27,
       5,
-      4
+      4,
+      18
     ],
-    "quarterChange": -20,
-    "annualChange": 33,
+    "quarterChange": 358,
+    "annualChange": 7,
     "quarterChangeByPeriod": {
+      "sep2026": 358,
       "jun2026": -20,
       "mar2026": -81
     },
     "annualChangeByPeriod": {
+      "sep2026": 7,
       "jun2026": 33,
       "mar2026": 100
     },
-    "jun2025": 3,
     "sep2025": 17,
     "dec2025": 27,
     "mar2026": 5,
     "jun2026": 4,
+    "sep2026": 18,
+    "jun2025": 3,
     "mar2025": 0
   },
   {
@@ -3958,23 +4541,27 @@ export const sellersData = [
       188,
       271,
       183,
-      154
+      154,
+      231
     ],
-    "quarterChange": -16,
-    "annualChange": 8,
+    "quarterChange": 50,
+    "annualChange": 23,
     "quarterChangeByPeriod": {
+      "sep2026": 50,
       "jun2026": -16,
       "mar2026": -32
     },
     "annualChangeByPeriod": {
+      "sep2026": 23,
       "jun2026": 8,
       "mar2026": 110
     },
-    "jun2025": 144,
     "sep2025": 188,
     "dec2025": 271,
     "mar2026": 183,
     "jun2026": 154,
+    "sep2026": 231,
+    "jun2025": 144,
     "mar2025": 87
   }
 ]
