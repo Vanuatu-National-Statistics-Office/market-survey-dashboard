@@ -36,6 +36,14 @@ import {
 X,
 } from 'lucide-react'
 
+type QuarterKey = 'mar2026' | 'jun2026' | 'sep2026'
+type DataPeriodKey =
+  | 'mar2025'
+  | 'jun2025'
+  | 'sep2025'
+  | 'dec2025'
+  | QuarterKey
+
 function App() {
 
   const isAndroidApp = Capacitor.getPlatform() === 'android'
@@ -56,7 +64,7 @@ function App() {
   >('overview')
 const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
 const [selectedQuarter, setSelectedQuarter] =
-  useState<'mar2026' | 'jun2026'>('jun2026')
+  useState<QuarterKey>('sep2026')
 const quarterConfig = {
   // YoY figures are published rates from official March 2026 tables.
   mar2026: {
@@ -103,9 +111,42 @@ const quarterConfig = {
       sellersAnnualChange: 8,
     },
   },
+
+  // Published September 2026 year-on-year and quarter-on-quarter figures.
+  sep2026: {
+    label: 'September Quarter 2026',
+    shortLabel: 'September Quarter',
+    releaseDate: '16 December 2026',
+    reportUrl: `${import.meta.env.BASE_URL}reports/MS_SEP_26.pdf`,
+    excelUrl: `${import.meta.env.BASE_URL}downloads/market-survey-september-2026.xlsx`,
+    summary: {
+      volumeIndex: 146,
+      volumeChange: 69,
+      volumeAnnualChange: 54,
+      priceIndex: 156,
+      priceChange: -11,
+      priceAnnualChange: 7,
+      totalValue: 1956,
+      totalValueChange: 67,
+      totalValueAnnualChange: 68,
+      sellers: 231,
+      sellersChange: 50,
+      sellersAnnualChange: 23,
+    },
+  },
 } as const
 
 const currentQuarter = quarterConfig[selectedQuarter]
+const comparisonPeriodLabel: Record<QuarterKey, string> = {
+  mar2026: 'Mar 2025',
+  jun2026: 'Jun 2025',
+  sep2026: 'Sep 2025',
+}
+const fullComparisonPeriodLabel: Record<QuarterKey, string> = {
+  mar2026: 'March 2025',
+  jun2026: 'June 2025',
+  sep2026: 'September 2025',
+}
 const selectedGroupName =
   selectedCommodity === 'staple'
     ? 'STAPLE PRODUCE'
@@ -128,8 +169,8 @@ const selectedCommodityLabel =
 const calculateAnnualChange = (
   row:
     | {
-        annualChange: number
-        annualChangeByPeriod?: Partial<Record<'mar2026' | 'jun2026', number>>
+        annualChange: number | null
+        annualChangeByPeriod?: Partial<Record<QuarterKey, number | null>>
       }
     | null
     | undefined
@@ -141,8 +182,9 @@ const calculateAnnualChange = (
     return publishedRate
   }
 
-  // The latest published rate on an individual row belongs to June 2026.
-  if (selectedQuarter === 'jun2026' && Number.isFinite(row.annualChange)) {
+  // The generated row's latest rate belongs to September 2026.
+  if (selectedQuarter === 'sep2026' && typeof row.annualChange === 'number'
+    && Number.isFinite(row.annualChange)) {
     return row.annualChange
   }
 
@@ -218,7 +260,7 @@ const selectedSellersRow = selectedGroupName
   : null
 
 const renderAnnualChange = (change: number | null) => {
-  const referenceQuarter = selectedQuarter === 'jun2026' ? 'Jun 2025' : 'Mar 2025'
+  const referenceQuarter = comparisonPeriodLabel[selectedQuarter]
   return (
     <small
       className={change === null || change === 0 ? '' : change > 0 ? 'positive' : 'negative'}
@@ -234,7 +276,7 @@ const renderAnnualChange = (change: number | null) => {
 // Compact accessible year-on-year change label for the three food-group cards.
 const renderGroupChange = (change: number | null, measure: 'Volume' | 'Price') => {
   const validChange = change !== null && Number.isFinite(change) ? change : null
-  const comparisonPeriod = selectedQuarter === 'jun2026' ? 'Jun 2025' : 'Mar 2025'
+  const comparisonPeriod = comparisonPeriodLabel[selectedQuarter]
   const direction = validChange === null ? '' : validChange > 0 ? '▲ +' : validChange < 0 ? '▼ ' : '— '
   const message = validChange !== null
     ? `${direction}${validChange}% YoY vs ${comparisonPeriod}`
@@ -410,40 +452,43 @@ const valueChartData = !selectedGroupName
         color: sellerProductColors[item.produce] ?? '#27899a',
       }))
 
-const filteredTrendData = selectedGroupName
-  ? [
-      {
-        period: 'Jun 2025',
-        volumeIndex: selectedVolumeRow?.jun2025 ?? 0,
-        priceIndex: selectedPriceRow?.jun2025 ?? 0,
-      },
-      {
-        period: 'Sep 2025',
-        volumeIndex: selectedVolumeRow?.sep2025 ?? 0,
-        priceIndex: selectedPriceRow?.sep2025 ?? 0,
-      },
-      {
-        period: 'Dec 2025',
-        volumeIndex: selectedVolumeRow?.dec2025 ?? 0,
-        priceIndex: selectedPriceRow?.dec2025 ?? 0,
-      },
-      {
-        period: 'Mar 2026',
-        volumeIndex: selectedVolumeRow?.mar2026 ?? 0,
-        priceIndex: selectedPriceRow?.mar2026 ?? 0,
-      },
+// Include only quarters up to the user's selection (maximum five points).
+const trendPeriods = [
+  { period: 'Jun 2025', key: 'jun2025' },
+  { period: 'Sep 2025', key: 'sep2025' },
+  { period: 'Dec 2025', key: 'dec2025' },
+  { period: 'Mar 2026', key: 'mar2026' },
+  { period: 'Jun 2026', key: 'jun2026' },
+  { period: 'Sep 2026', key: 'sep2026' },
+] as const
+const currentTrendIndex = trendPeriods.findIndex((period) => period.key === selectedQuarter)
+const filteredTrendPeriods = trendPeriods.slice(
+  Math.max(0, currentTrendIndex - 4),
+  currentTrendIndex + 1
+)
+const filteredTrendData = filteredTrendPeriods.map((period) => {
+  const marketTrend = marketSurveyData.trend.find((item) => item.period === period.period)
+  return {
+    period: period.period,
+    volumeIndex: selectedGroupName
+      ? selectedVolumeRow?.[period.key] ?? 0
+      : marketTrend?.volumeIndex ?? 0,
+    priceIndex: selectedGroupName
+      ? selectedPriceRow?.[period.key] ?? 0
+      : marketTrend?.priceIndex ?? 0,
+  }
+})
 
-      ...(selectedQuarter === 'jun2026'
-        ? [
-            {
-              period: 'Jun 2026',
-              volumeIndex: selectedVolumeRow?.jun2026 ?? 0,
-              priceIndex: selectedPriceRow?.jun2026 ?? 0,
-            },
-          ]
-        : []),
-    ]
-  : marketSurveyData.trend
+// Show a comparable five-quarter window for each selected release.
+const currentPeriodIndex = marketSurveyData.periods.findIndex(
+  (period) => period.key === selectedQuarter
+)
+const visibleTablePeriods = currentPeriodIndex < 0
+  ? []
+  : marketSurveyData.periods.slice(
+      Math.max(0, currentPeriodIndex - 4),
+      currentPeriodIndex + 1
+    )
 
 const selectedSellerRows = (() => {
   if (!selectedGroupName) {
@@ -1076,12 +1121,13 @@ if (isAndroidApp && showCoverPage) {
     value={selectedQuarter}
     onChange={(e) =>
       setSelectedQuarter(
-        e.target.value as 'mar2026' | 'jun2026'
+        e.target.value as QuarterKey
       )
     }
   >
     <option value="mar2026">March Quarter</option>
     <option value="jun2026">June Quarter</option>
+    <option value="sep2026">September Quarter</option>
   </select>
 </div>
 
@@ -1288,7 +1334,7 @@ if (isAndroidApp && showCoverPage) {
     </div>
     <p style={{ fontSize: '12px', opacity: 0.8, margin: '12px 2px 0' }}>
       Volume change reflects the Volume Index for quantities supplied, not a direct measure of sales.
-      Year-on-year compares with {selectedQuarter === 'jun2026' ? 'June 2025' : 'March 2025'}.
+      Year-on-year compares with {fullComparisonPeriodLabel[selectedQuarter]}.
     </p>
   </article>
   <article className="panel overview-highlights">
@@ -1525,8 +1571,7 @@ if (isAndroidApp && showCoverPage) {
       <div>
         <h2>Quarterly Volume and Price Trend</h2>
         <p>
-  {selectedCommodityLabel} · June 2025 –{' '}
-  {selectedQuarter === 'mar2026' ? 'March 2026' : 'June 2026'}
+  {selectedCommodityLabel} · {filteredTrendPeriods[0]?.period} – {currentQuarter.label}
 </p>
       </div>
 
@@ -1591,9 +1636,7 @@ if (isAndroidApp && showCoverPage) {
 </h2>
 
 <p>
-  {selectedQuarter === 'mar2026'
-    ? 'March 2025 – March 2026'
-    : 'June 2025 – June 2026'}
+  {visibleTablePeriods[0]?.label} – {currentQuarter.label}
   {' '}· Quarterly data by produce and commodity group
 </p>
               </div>
@@ -1646,18 +1689,9 @@ if (isAndroidApp && showCoverPage) {
   <tr>
     <th>Produce</th>
 
-    {selectedQuarter === 'mar2026' && (
-      <th>Mar 2025</th>
-    )}
-
-    <th>Jun 2025</th>
-    <th>Sep 2025</th>
-    <th>Dec 2025</th>
-    <th>Mar 2026</th>
-
-    {selectedQuarter === 'jun2026' && (
-      <th>Jun 2026</th>
-    )}
+    {visibleTablePeriods.map((period) => (
+      <th key={period.key}>{period.label}</th>
+    ))}
 
     <th>% Change Prev. Qtr</th>
     <th>% Change Same Qtr LY</th>
@@ -1666,13 +1700,10 @@ if (isAndroidApp && showCoverPage) {
 
     <tbody>
   {filteredTableData.map((item) => {
-    const quarterChange =
-      item.quarterChangeByPeriod?.[selectedQuarter] ??
-      item.quarterChange
-
-    const annualChange =
-      item.annualChangeByPeriod?.[selectedQuarter] ??
-      item.annualChange
+    const quarterChange = item.quarterChangeByPeriod?.[selectedQuarter] ??
+      (selectedQuarter === 'sep2026' ? item.quarterChange : null)
+    const annualChange = item.annualChangeByPeriod?.[selectedQuarter] ??
+      (selectedQuarter === 'sep2026' ? item.annualChange : null)
 
     return (
       <tr
@@ -1693,43 +1724,42 @@ if (isAndroidApp && showCoverPage) {
   )}
 </td>
 
-        {selectedQuarter === 'mar2026' && (
-          <td>{item.mar2025?.toLocaleString() ?? '-'}</td>
-        )}
-
-        <td>{item.jun2025?.toLocaleString() ?? '-'}</td>
-        <td>{item.sep2025?.toLocaleString() ?? '-'}</td>
-        <td>{item.dec2025?.toLocaleString() ?? '-'}</td>
-        <td>{item.mar2026?.toLocaleString() ?? '-'}</td>
-
-        {selectedQuarter === 'jun2026' && (
-          <td>{item.jun2026?.toLocaleString() ?? '-'}</td>
-        )}
+        {visibleTablePeriods.map((period) => (
+          <td key={period.key}>
+            {item[period.key as DataPeriodKey]?.toLocaleString() ?? '-'}
+          </td>
+        ))}
 
         <td
           className={
-            quarterChange > 0
-              ? 'table-positive'
-              : quarterChange < 0
-                ? 'table-negative'
-                : ''
+            quarterChange === null
+              ? ''
+              : quarterChange > 0
+                ? 'table-positive'
+                : quarterChange < 0
+                  ? 'table-negative'
+                  : ''
           }
         >
-          {quarterChange > 0 ? '+' : ''}
-          {quarterChange ?? 0}%
+          {quarterChange === null
+            ? 'n.a.'
+            : `${quarterChange > 0 ? '+' : ''}${quarterChange}%`}
         </td>
 
         <td
           className={
-            annualChange > 0
-              ? 'table-positive'
-              : annualChange < 0
-                ? 'table-negative'
-                : ''
+            annualChange === null
+              ? ''
+              : annualChange > 0
+                ? 'table-positive'
+                : annualChange < 0
+                  ? 'table-negative'
+                  : ''
           }
         >
-          {annualChange > 0 ? '+' : ''}
-          {annualChange ?? 0}%
+          {annualChange === null
+            ? 'n.a.'
+            : `${annualChange > 0 ? '+' : ''}${annualChange}%`}
         </td>
       </tr>
     )

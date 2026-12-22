@@ -587,7 +587,7 @@ def build_dashboard_data(
         }
 
         merge_historical_periods(
-    Path("source-data/2026"),
+    workbook_path.parent,
     workbook_path,
     tables,
 )
@@ -651,8 +651,10 @@ def build_dashboard_data(
                     "value": value_row["values"][latest_index],
                     "volumeIndex": volume_row["values"][latest_index],
                     "volumeChange": volume_row["quarterChange"],
+                    "volumeAnnualChange": volume_row["annualChange"],
                     "priceIndex": price_row["values"][latest_index],
                     "priceChange": price_row["quarterChange"],
+                    "priceAnnualChange": price_row["annualChange"],
                     "sellers": sellers_row["values"][latest_index],
                 }
             )
@@ -711,12 +713,16 @@ def build_dashboard_data(
             "summary": {
                 "volumeIndex": table4_total["values"][latest_index],
                 "volumeChange": table4_total["quarterChange"],
+                "volumeAnnualChange": table4_total["annualChange"],
                 "priceIndex": table5_total["values"][latest_index],
                 "priceChange": table5_total["quarterChange"],
+                "priceAnnualChange": table5_total["annualChange"],
                 "totalValue": table3_total["values"][latest_index],
                 "totalValueChange": table3_total["quarterChange"],
+                "totalValueAnnualChange": table3_total["annualChange"],
                 "sellers": table6_total["values"][latest_index],
                 "sellersChange": table6_total["quarterChange"],
+                "sellersAnnualChange": table6_total["annualChange"],
             },
             "trend": trend,
             "commodityGroups": commodity_groups,
